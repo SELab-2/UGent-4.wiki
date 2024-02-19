@@ -18,7 +18,7 @@ Deze moeten natuurlijk eerst kunnen inloggen.
 |          Actoren| Student, lesgever, administrator|
 |     Normale flow| 1. De gebruiker vult email en wachtwoord in. <br> 2. De gebruiker drukt op de log in knop.|
 
-# Student
+## Student
 
 |            Titel| Student dient een taak in.|
 |----------------:|-|
@@ -28,7 +28,7 @@ Deze moeten natuurlijk eerst kunnen inloggen.
 |     Normale flow| 1. Student drukt op de knop om zijn oplossing te uploaden. <br>2. De student selecteert de juiste bestanden. <br>3. De student drukt op de knop om in te dienen. <br>4. De student krijgt een pop-up te zien en moet nogmaals zijn indiening bevestigen. <br>5. De student komt op een bevestigingsscherm terecht dat de opdracht succesvol is ingediend.|
 |Alternatieve flow| Wanneer de student niet op de bevestigingsknop drukt, wordt de indiening geannuleerd.|
 
-# Lesgever
+## Lesgever
 
 |            Titel| Lesgever maakt een nieuwe opdracht aan.|
 |----------------:|-|
@@ -62,7 +62,7 @@ Deze moeten natuurlijk eerst kunnen inloggen.
 |     Normale flow| |
 |Alternatieve flow| |
 
-# Admin
+## Admin
 
 |            Titel| Admin voegt een nieuw vak toe.|
 |----------------:|-|
