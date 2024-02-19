@@ -10,7 +10,6 @@
 # Use Cases
 Er zijn in totaal 3 verschillende rollen die een gebruiker kan aannemen: student, lesgever of admin.
 Deze moeten natuurlijk eerst kunnen inloggen.
-### Inloggen
 
 |            Titel| Een gebruiker logt in. |
 |----------------:|-|
