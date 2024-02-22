@@ -116,7 +116,7 @@ Deze moeten natuurlijk eerst kunnen inloggen.
 |     Normale flow| 1. De admin drukt op de knop om een vak toe te voegen. <br>2. De admin vult de gegevens van het vak aan: beschrijving, lesgever... <br>3. De admin drukt op de aanmaak knop. <br>4. De admin moet via een pop-up de aanmaak van het vak bevestigen.|
 |Alternatieve flow| Wanneer de admin de aanmaak niet bevestigd, wordt er geen nieuw vak aangemaakt.|
 
-|            Actie| Admin wijzigt de gegevens van een vak.|
+|            Actie| Admin wijzigt de gegevens van een vak (vb. beschrijving, lesgever, ingeschreven studenten).|
 |----------------:|-|
 |      Preconditie| De admin is ingelogd en bevindt zich op de pagina van het vak.|
 |     Postconditie| De admin bevindt zich op de gewijzigde pagina van het vak.|
@@ -126,32 +126,17 @@ Deze moeten natuurlijk eerst kunnen inloggen.
 
 |            Actie| Admin verwijdert een vak.|
 |----------------:|-|
-|      Preconditie| |
-|     Postconditie| |
-|          Actoren| |
-|     Normale flow| |
-|Alternatieve flow| |
+|      Preconditie| De admin is ingelogd en bevindt zich op de pagina van het vak.|
+|     Postconditie| De admin bevindt zich op de vakkenlijst, zonder het verwijderde vak.|
+|          Actoren| Admin|
+|     Normale flow| 1. De admin drukt op de knop om het vak te wijzigen. <br>2. De admin drukt op de knop om het vak te verwijderen. <br>3. De admin moet via een pop-up bevestigen dat het vak verwijdert dient te worden.|
+|Alternatieve flow| Wanneer de admin niet bevestigd, wordt het vak niet verwijderd.|
 
-|            Actie| Admin schrijft een student in voor een vak.|
-|----------------:|-|
-|      Preconditie| |
-|     Postconditie| |
-|          Actoren| |
-|     Normale flow| |
-|Alternatieve flow| |
 
-|            Actie| Admin schrijft een student uit voor een vak.|
+|            Actie| Admin wijzigt de gegevens van een gebruiker (vb. rol, vak waarvan de persoon lesgever is, ingeschreven vakken van een student).|
 |----------------:|-|
-|      Preconditie| |
-|     Postconditie| |
-|          Actoren| |
-|     Normale flow| |
-|Alternatieve flow| |
-
-|            Actie| Admin wijzigt de rol van een gebruiker.|
-|----------------:|-|
-|      Preconditie| |
-|     Postconditie| |
-|          Actoren| |
-|     Normale flow| |
-|Alternatieve flow| |
+|      Preconditie| Admin is ingelogd en bevindt zich op de lijst van alle gebruikers|
+|     Postconditie| Gebruiker is succesvol gewijzigd|
+|          Actoren| Admin|
+|     Normale flow| <br>1. De admin selecteert de gebruiker die gewijzigd dient te worden. <br>2. De admin drukt op de knop om de gegevens te wijzigen. <br>3. De admin wijzigt de gegevens en drukt op de knop om op te slaan. <br>4. De admin moet via een pop-up bevestigen dat de gebruiker gewijzigd dient te worden.|
+|Alternatieve flow| Wanneer de admin niet bevestigd, wordt de gebruiker niet gewijzigd.|
