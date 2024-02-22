@@ -75,11 +75,10 @@ Deze moeten natuurlijk eerst kunnen inloggen.
 
 |            Actie| Lesgever geeft scores aan de studenten|
 |----------------:|-|
-|      Preconditie| |
-|     Postconditie| |
-|          Actoren| |
-|     Normale flow| |
-|Alternatieve flow| |
+|      Preconditie| De lesgever bevindt zich op de pagina van het project.|
+|     Postconditie| De lesgever heeft elke student/groep een score gegeven.|
+|          Actoren| Lesgever|
+|     Normale flow| <br>1. De lesgever drukt op de knop om een lijst van alle indieningen te zien. <br>2. De lesgever selecteert een indiening. <br>3. De lesgever drukt op de knop om de indienen te beoordelen. <br>4. De lesgever geeft de score in en drukt op bevestigen. (Hier zou ik niet met een extra pop-up werken, anders wordt het een beetje veel klikken als de prof 100+ studenten moet beoordelen?)|
 
 
 |            Actie| Lesgever opent de mogelijkheid om groepjes te vormen.|
