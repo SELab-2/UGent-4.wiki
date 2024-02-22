@@ -16,7 +16,8 @@ Deze moeten natuurlijk eerst kunnen inloggen.
 |      Preconditie| Gebruiker bezoekt de site, maar is nog niet ingelogd.|
 |     Postconditie| Gebruiker is ingelogd en komt op de home pagina van de site terecht.|
 |          Actoren| Student, lesgever, administrator|
-|     Normale flow| 1. De gebruiker vult email en wachtwoord in. <br> 2. De gebruiker drukt op de log in knop.|
+|     Normale flow| 1. De gebruiker vult email en wachtwoord in. <br> 2. De gebruiker drukt op de log in knop. <br>3. De gebruiker wordt doorverwezen naar de home pagina.|
+|Alternatieve flow| Wanneer de gebruiker foutieve login-gegevens invult, wordt een error melding getoond.|
 
 ## Student
 
