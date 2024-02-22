@@ -26,7 +26,7 @@ Deze moeten natuurlijk eerst kunnen inloggen.
 |      Preconditie| Student is ingelogd en bevindt zich op de indienpagina van de opdracht.|
 |     Postconditie| Student heeft zijn oplossing succesvol ingediend.|
 |          Actoren| Student|
-|     Normale flow| 1. Student drukt op de knop om zijn oplossing te uploaden. <br>2. De student selecteert de juiste bestanden. <br>3. De student drukt op de knop om in te dienen. <br>4. De student krijgt een pop-up te zien en moet nogmaals zijn indiening bevestigen. <br>5. De student komt op een bevestigingsscherm terecht dat de opdracht succesvol is ingediend.|
+|     Normale flow| 1. Student drukt op de knop om zijn oplossing te uploaden. <br>2. De student selecteert de juiste bestanden. <br>3. De student drukt op de knop om in te dienen. <br>4. De student krijgt een pop-up te zien en moet nogmaals zijn indiening bevestigen. <br>5. De student komt op een bevestigingsscherm terecht dat meedeelt dat de opdracht succesvol is ingediend.|
 |Alternatieve flow| Wanneer de student niet op de bevestigingsknop drukt, wordt de indiening geannuleerd.|
 
 
@@ -35,13 +35,13 @@ Deze moeten natuurlijk eerst kunnen inloggen.
 |      Preconditie| Student is ingelogd en bevindt zich op de paginga van het vak waarvoor hij/zij een groep moet vormen.|
 |     Postconditie| Student is toegetreden tot een groep. |
 |          Actoren| Student|
-|     Normale flow| 1. Student drukt op de knop om tot een groep toe te treden. <br>2. De student selecteert een groep. <br>3. De student drukt op de knop om te groep te betreden. <br>4. De student krijgt een pop-up te zien en moet nogmaals bevestigen. <br>5. De student komt op terug op het vakscherm terecht en ziet nu ook zijn groep.|
+|     Normale flow| 1. Student drukt op de knop om tot een groep toe te treden. <br>2. De student selecteert een groep. <br>3. De student drukt op de knop om tot de groep te betreden. <br>4. De student krijgt een pop-up te zien en moet nogmaals bevestigen. <br>5. De student komt terug op het vakscherm terecht en ziet nu ook zijn groep.|
 |Alternatieve flow| Wanneer de student niet op de bevestigingsknop drukt, zal hij/zij niet tot de groep toetreden.|
 
 |            Actie| Student verlaat hun groep.|
 |----------------:|-|
 |      Preconditie| Student is ingelogd en bevindt zich op de paginga van het vak waarvoor hij/zij de groep wil verlaten.|
-|     Postconditie| Student is behoort niet meer tot de groep. |
+|     Postconditie| Student behoort niet meer tot de groep. |
 |          Actoren| Student|
 |     Normale flow| 1. Student drukt op de knop om de groep te verlaten. <br>2. De student krijgt een pop-up te zien en moet bevestigen. <br>3. De student komt op terug op het vakscherm terecht en ziet geen groep meer.|
 |Alternatieve flow| Wanneer de student niet op de bevestigingsknop drukt, zal hij/zij niet de groep niet verlaten.|
@@ -78,7 +78,7 @@ Deze moeten natuurlijk eerst kunnen inloggen.
 |      Preconditie| De lesgever bevindt zich op de pagina van het project.|
 |     Postconditie| De lesgever heeft elke student/groep een score gegeven.|
 |          Actoren| Lesgever|
-|     Normale flow| <br>1. De lesgever drukt op de knop om een lijst van alle indieningen te zien. <br>2. De lesgever selecteert een indiening. <br>3. De lesgever drukt op de knop om de indienen te beoordelen. <br>4. De lesgever geeft de score in en drukt op bevestigen. (Hier zou ik niet met een extra pop-up werken, anders wordt het een beetje veel klikken als de prof 100+ studenten moet beoordelen?)|
+|     Normale flow| <br>1. De lesgever drukt op de knop om een lijst van alle indieningen te zien. <br>2. De lesgever selecteert een indiening. <br>3. De lesgever drukt op de knop om de indiening te beoordelen. <br>4. De lesgever geeft de score in en drukt op bevestigen. (Hier zou ik niet met een extra pop-up werken, anders wordt het een beetje veel klikken als de prof 100+ studenten moet beoordelen?)|
 
 
 |            Actie| Lesgever opent de mogelijkheid om groepjes te vormen.|
@@ -113,7 +113,7 @@ Deze moeten natuurlijk eerst kunnen inloggen.
 |     Postconditie| Er is een nieuw vak toegevoegd.|
 |          Actoren| Admin|
 |     Normale flow| 1. De admin drukt op de knop om een vak toe te voegen. <br>2. De admin vult de gegevens van het vak aan: beschrijving, lesgever... <br>3. De admin drukt op de aanmaak knop. <br>4. De admin moet via een pop-up de aanmaak van het vak bevestigen.|
-|Alternatieve flow| Wanneer de admin de aanmaak niet bevestigd, wordt er geen nieuw vak aangemaakt.|
+|Alternatieve flow| Wanneer de admin de aanmaak niet bevestigt, wordt er geen nieuw vak aangemaakt.|
 
 |            Actie| Admin wijzigt de gegevens van een vak (vb. beschrijving, lesgever, ingeschreven studenten).|
 |----------------:|-|
@@ -129,7 +129,7 @@ Deze moeten natuurlijk eerst kunnen inloggen.
 |     Postconditie| De admin bevindt zich op de vakkenlijst, zonder het verwijderde vak.|
 |          Actoren| Admin|
 |     Normale flow| 1. De admin drukt op de knop om het vak te wijzigen. <br>2. De admin drukt op de knop om het vak te verwijderen. <br>3. De admin moet via een pop-up bevestigen dat het vak verwijdert dient te worden.|
-|Alternatieve flow| Wanneer de admin niet bevestigd, wordt het vak niet verwijderd.|
+|Alternatieve flow| Wanneer de admin niet bevestigt, wordt het vak niet verwijderd.|
 
 
 |            Actie| Admin wijzigt de gegevens van een gebruiker (vb. rol, vak waarvan de persoon lesgever is, ingeschreven vakken van een student).|
@@ -138,4 +138,4 @@ Deze moeten natuurlijk eerst kunnen inloggen.
 |     Postconditie| Gebruiker is succesvol gewijzigd|
 |          Actoren| Admin|
 |     Normale flow| <br>1. De admin selecteert de gebruiker die gewijzigd dient te worden. <br>2. De admin drukt op de knop om de gegevens te wijzigen. <br>3. De admin wijzigt de gegevens en drukt op de knop om op te slaan. <br>4. De admin moet via een pop-up bevestigen dat de gebruiker gewijzigd dient te worden.|
-|Alternatieve flow| Wanneer de admin niet bevestigd, wordt de gebruiker niet gewijzigd.|
+|Alternatieve flow| Wanneer de admin niet bevestigt, wordt de gebruiker niet gewijzigd.|
