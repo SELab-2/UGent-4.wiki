@@ -78,7 +78,7 @@ Deze moeten natuurlijk eerst kunnen inloggen.
 |      Preconditie| De lesgever bevindt zich op de pagina van het project.|
 |     Postconditie| De lesgever heeft elke student/groep een score gegeven.|
 |          Actoren| Lesgever|
-|     Normale flow| <br>1. De lesgever drukt op de knop om een lijst van alle indieningen te zien. <br>2. De lesgever selecteert een indiening. <br>3. De lesgever drukt op de knop om de indiening te beoordelen. <br>4. De lesgever geeft de score in en drukt op bevestigen. (Hier zou ik niet met een extra pop-up werken, anders wordt het een beetje veel klikken als de prof 100+ studenten moet beoordelen?)|
+|     Normale flow| 1. De lesgever drukt op de knop om een lijst van alle indieningen te zien. <br>2. De lesgever selecteert een indiening. <br>3. De lesgever drukt op de knop om de indiening te beoordelen. <br>4. De lesgever geeft de score in en drukt op bevestigen. Hier wordt niet met een extra pop-up gewerkt, het wordt anders namelijk veel klikken als de lesgever 100+ studenten moet beoordelen.|
 
 
 |            Actie| Lesgever opent de mogelijkheid om groepjes te vormen.|
@@ -102,7 +102,7 @@ Deze moeten natuurlijk eerst kunnen inloggen.
 |      Preconditie| De lesgever is ingelogd en bevindt zich op de pagina van het vak waarvoor groepen moeten worden gemaakt.|
 |     Postconditie| Studenten van het vak kunnen zijn opgedeeld in groepen.|
 |          Actoren| Lesgever|
-|     Normale flow| 1. De lesgever drukt op de knop om groepen te maken. <br>2. De lesgever geeft aan met hoeveel personen je in een groep mag zitten en verdeeld de studenten over groepen. (Hier mss ook een random knop die studenten automatisch random verdeeld?) <br>3. De lesgever drukt op de bevestigingsknop. <br>4. De lesgever krijgt een pop-up en moet nogmaals bevestigen.
+|     Normale flow| 1. De lesgever drukt op de knop om groepen te maken. <br>2. De lesgever geeft aan met hoeveel personen je in een groep mag zitten en verdeeld de studenten over groepen. Dit kan zowel manueel door bij een groep op het plusje te drukken en studenten te selecteren, als automatisch (random). <br>3. De lesgever drukt op de bevestigingsknop. <br>4. De lesgever krijgt een pop-up en moet nogmaals bevestigen.
 |Alternatieve flow| Wanneer de lesgever niet op de bevestigingsknop van de pop-up drukt, worden er geen groepen gemaakt.|
 
 ## Admin
