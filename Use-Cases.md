@@ -1,13 +1,4 @@
-# Template (te verwijderen)
-|            Actie| |
-|----------------:|-|
-|      Preconditie| |
-|     Postconditie| |
-|          Actoren| |
-|     Normale flow| |
-|Alternatieve flow| |
-
-# Use Cases
+# Log in
 Er zijn in totaal 3 verschillende rollen die een gebruiker kan aannemen: student, lesgever of admin.
 Deze moeten natuurlijk eerst kunnen inloggen.
 
@@ -19,7 +10,7 @@ Deze moeten natuurlijk eerst kunnen inloggen.
 |     Normale flow| 1. De gebruiker vult email en wachtwoord in. <br> 2. De gebruiker drukt op de log in knop. <br>3. De gebruiker wordt doorverwezen naar de home pagina.|
 |Alternatieve flow| Wanneer de gebruiker foutieve login-gegevens invult, wordt een error melding getoond.|
 
-## Student
+# Student
 
 |            Actie| Student dient een taak in.|
 |----------------:|-|
@@ -47,7 +38,7 @@ Deze moeten natuurlijk eerst kunnen inloggen.
 |Alternatieve flow| Wanneer de student niet op de bevestigingsknop drukt, zal hij/zij niet de groep niet verlaten.|
 
 
-## Lesgever
+# Lesgever
 
 |            Actie| Lesgever maakt een nieuwe opdracht aan.|
 |----------------:|-|
@@ -105,7 +96,7 @@ Deze moeten natuurlijk eerst kunnen inloggen.
 |     Normale flow| 1. De lesgever drukt op de knop om groepen te maken. <br>2. De lesgever geeft aan met hoeveel personen je in een groep mag zitten en verdeeld de studenten over groepen. Dit kan zowel manueel door bij een groep op het plusje te drukken en studenten te selecteren, als automatisch (random). <br>3. De lesgever drukt op de bevestigingsknop. <br>4. De lesgever krijgt een pop-up en moet nogmaals bevestigen.
 |Alternatieve flow| Wanneer de lesgever niet op de bevestigingsknop van de pop-up drukt, worden er geen groepen gemaakt.|
 
-## Admin
+# Admin
 
 |            Actie| Admin voegt een nieuw vak toe.|
 |----------------:|-|
