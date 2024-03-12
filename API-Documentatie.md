@@ -156,37 +156,31 @@
 }
 ```
 
-Scores
-GET /api/scores
+# Scores
 
-Geeft een lijst met alle scores terug.
-POST /api/scores
+## HTTP Requests
 
-Maakt een nieuwe score aan in de databank.
-GET /api/scores/int:id
+### 1. /api/scores
+   - **GET**: Krijg een lijst van alle scores in JSON-formaat.
+      - Parameters:
+         - `indiening=<int>`: Filtert scores op hun corresponderende indiening.
+   - **POST**: Maak een nieuwe score aan. Zie `JSON-voorstelling` voor `body` vereisten.
 
-Geeft de informatie in JSON-formaat over de score met het opgegeven ID.
-PUT /api/scores/int:id
+### 2. api/scores/\<int:id\>
+   - **GET**: Krijg de score met gegeven `score_id` in JSON-formaat.
+   - **PUT**: Pas de score met gegeven `score_id` aan. Zie `JSON-voorstelling` voor `body` vereisten.
+   - **DELETE**: Verwijder de score met gegeven `score_id`
 
-Past de score met het opgegeven ID aan.
-Groepen
-GET /api/groepen
+## JSON-voorstelling:
+```py
+{
+    ("score_id": <int>),
+    "score": <int>,
+    "indiening": <int>
+}
+```
 
-Geeft een lijst met alle groepen terug.
-Parameters
+## Validatie Testen
+   - `score` moet onder de `max_score` van het project liggen.
+   - Elke indiening kan maximum één score krijgen.
 
-    project=<project_id>: Filtert groepen op project.
-    student=<id>: Filtert groepen op student.
-
-POST /api/groepen
-
-Maakt een nieuwe groep aan in de databank.
-GET /api/groepen/int:id
-
-Geeft de informatie in JSON-formaat over de groep met het opgegeven ID.
-PUT /api/groepen/int:id
-
-Past de groep met het opgegeven ID aan.
-Conclusie
-
-Dit is een overzicht van de beschikbare endpoints in onze API. Door deze endpoints te gebruiken, kun je verschillende acties uitvoeren om gegevens te beheren en te manipuleren binnen onze applicatie. Als je verdere vragen hebt of hulp nodig hebt, aarzel dan niet om contact met ons op te nemen.
