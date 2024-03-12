@@ -1,10 +1,8 @@
-API Documentatie
+# API Documentatie
 
-Welkom bij de documentatie van onze API. Hier vind je alle informatie die je nodig hebt om met onze API te werken.
-Inleiding
+Dit is de documentatie van de API. Hier vind u alle informatie die u nodig heeft om de API te hanteren.
 
-Onze API biedt endpoints voor het beheren van gebruikers, vakken, projecten, indieningen, scores en groepen. Deze endpoints kunnen worden gebruikt om gegevens op te halen, toe te voegen, bij te werken en te verwijderen.
-Gebruikers
+## Gebruikers
 GET /api/gebruikers
 
 Geeft een lijst met alle gebruikers terug.
