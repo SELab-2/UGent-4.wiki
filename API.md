@@ -1,17 +1,14 @@
 # API Documentatie
 
-Dit is de documentatie van de API. Hier vind u alle informatie die u nodig heeft om de API te hanteren.
-
 ## Gebruikers
-GET /api/gebruikers
+**GET** /api/gebruikers
 
 Geeft een lijst met alle gebruikers terug.
 Parameters
 
-    is_lesgever=<bool>: Als dit true is, zal de lijst enkel lesgevers bevatten. Als dit false is, zal de lijst enkel studenten bevatten.
-    heeft_vak=<vak_id>: Geeft enkel gebruikers terug die het vak met het opgegeven ID volgen/geven.
+- is_lesgever=<bool>: Als dit true is, zal de lijst enkel lesgevers bevatten, anders enkel studenten.
 
-POST /api/gebruikers
+**POST** /api/gebruikers
 
 Maakt een nieuwe gebruiker aan in de databank.
 GET /api/gebruikers/int:id
