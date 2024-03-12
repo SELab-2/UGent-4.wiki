@@ -2,13 +2,13 @@
 
 ## HTTP Requests
 
-# 1. **/api/gebruikers**
+### 1. **/api/gebruikers**
 
    - **GET**: Geeft een JSON lijst met alle gebruikers terug.
       - Parameters:
 ```is_lesgever=<bool>: Filtert gebruikers op lesgevers of studenten```
 
-# 2.  **/api/gebruikers/<int:id>**
+### 2.  **/api/gebruikers/<int:id>**
 
     - **GET**: Geeft de gebruiker terug met gegeven user_id in JSON-formaat.
     - **PUT**: Past de gebruiker met het opgegeven user_id aan. Zie JSON-voorstelling voor body requirements.
