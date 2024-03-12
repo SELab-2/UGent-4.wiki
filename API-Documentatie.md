@@ -4,15 +4,14 @@
 
 ### 1. **/api/gebruikers**
 
-   - **GET**: Geeft een JSON lijst met alle gebruikers terug.
+   - **GET**: Krijg een lijst van alle gebruikers in JSON-formaat.
       - Parameters:
          - `is_lesgever=<bool>`: Filtert gebruikers op lesgevers of studenten
 
 ### 2. **/api/gebruikers/\<int:id\>**
 
-    - **GET**: Geeft de gebruiker terug met gegeven user_id in JSON-formaat.
-
-    - **PUT**: Past de gebruiker met het opgegeven user_id aan. Zie JSON-voorstelling voor body requirements.
+    - **GET**: Krijg de gebruiker met gegeven `user_id` in JSON-formaat.
+    - **PUT**: Pas de gebruiker met gegeven `user_id` aan. Zie `JSON-voorstelling` voor `body` vereisten.
 
 ## JSON-voorstelling:
 ```
@@ -22,22 +21,30 @@
 }
 ```
 
-## Vakken
+#Vakken
 
-1.1 /api/vakken
+## HTTP Requests
 
-1.1 GET /api/vakken
+### 1. **/api/vakken**
+   - **GET**: Krijg een lijst van alle vakken in JSON-formaat.
+   - **POST**: Maak een nieuw vak aan. Zie `JSON-voorstelling` voor `body` vereisten.
 
-Geeft een lijst met alle vakken terug.
-POST /api/vakken
+### 2. **api/vakken/\<int:id\>
+   - **GET**: Krijg het vak met gegeven `vak_id` in JSON-formaat.
+   - **PUT**: Pas het vak met gegeven `vak_id` aan. Zie `JSON-voorstelling` voor `body` vereisten.
+   - **DELETE**: Verwijder het vak met gegeven `vak_id`
 
-Maakt een nieuw vak aan in de databank.
-GET /api/vakken/int:id
+## JSON-voorstelling:
+```
+{
+    "vak_id": <int>,
+    "naam": <string>,
+    "studenten": <list[int]>,
+    "lesgevers": <list[int]>
+}
+```
 
-Geeft de informatie in JSON-formaat over het vak met het opgegeven ID.
-PUT /api/vakken/int:id
 
-Past het vak met het opgegeven ID aan.
 Projecten
 GET /api/projecten
 
