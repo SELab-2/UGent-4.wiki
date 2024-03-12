@@ -21,6 +21,7 @@
 }
 ```
 
+
 # Vakken
 
 ## HTTP Requests
@@ -44,8 +45,42 @@
 }
 ```
 
+## Validatie Testen
 
-Projecten
+   - Een gebruiker in `studenten` moet `is_lesgever=false` hebben.
+   - Een gebruiker in `lesgevers` moet `is_lesgever=true` hebben.
+
+
+# Projecten
+
+## HTTP Requests
+
+### 1. /api/projecten
+   - **GET**: Krijg een lijst van alle projecten in JSON-formaat.
+      - Parameters:
+         - `vak=<int>`: Filtert projecten op hun corresponderend vak.
+   - **POST**: Maak een nieuw project aan. Zie `JSON-voorstelling` voor `body` vereisten.
+
+### 2. api/projecten/\<int:id\>
+   - **GET**: Krijg het project met gegeven `project_id` in JSON-formaat.
+   - **PUT**: Pas het project met gegeven `project_id` aan. Zie `JSON-voorstelling` voor `body` vereisten.
+   - **DELETE**: Verwijder het project met gegeven `project_id`
+
+
+## JSON-voorstelling:
+```json
+{
+    "project_id": <int>,
+    "titel": <string>,
+    "beschrijving": <string>,
+    "opgave_bestand": <file>,
+    "vak": <int>,
+    "max_score": <int> (default=20),
+    ["deadline": <YYYY-MM-DDTHH:MM>]
+}
+```
+
+
 GET /api/projecten
 
 Geeft een lijst met alle projecten terug.
