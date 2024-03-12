@@ -4,6 +4,9 @@
 
 ### HTTP Requests
 
+> [!NOTE]
+> Useful information that users should know, even when skimming content.
+
 1.1 **GET** /api/gebruikers
 
 Geeft een JSON lijst met alle gebruikers terug.
