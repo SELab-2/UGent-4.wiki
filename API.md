@@ -1,23 +1,30 @@
 # API Documentatie
 
 ## Gebruikers
-**GET** /api/gebruikers
 
-Geeft een lijst met alle gebruikers terug.
+### HTTP Requests
+
+1.1 **GET** /api/gebruikers
+
+Geeft een JSON lijst met alle gebruikers terug.
 Parameters
-
 - is_lesgever=<bool>: Als dit true is, zal de lijst enkel lesgevers bevatten, anders enkel studenten.
 
-**POST** /api/gebruikers
+2.1 **GET** /api/gebruikers/<int:id>
+Geeft de gebruiker terug met gegeven user_id in JSON-formaat.
 
-Maakt een nieuwe gebruiker aan in de databank.
-GET /api/gebruikers/int:id
-
-Geeft de informatie in JSON-formaat over de gebruiker met het opgegeven ID.
-PUT /api/gebruikers/int:id
-
+2.2 **PUT** /api/gebruikers/<int:id>
 Past de gebruiker met het opgegeven ID aan.
-Vakken
+
+### JSON-voorstelling:
+`
+{
+    "user": <int>,
+    "is_lesgever": <bool>
+}
+`
+
+## Vakken
 GET /api/vakken
 
 Geeft een lijst met alle vakken terug.
