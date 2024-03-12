@@ -2,13 +2,13 @@
 
 ## HTTP Requests
 
-### 1. **/api/gebruikers**
+### 1. /api/gebruikers
 
    - **GET**: Krijg een lijst van alle gebruikers in JSON-formaat.
       - Parameters:
          - `is_lesgever=<bool>`: Filtert gebruikers op lesgevers of studenten
 
-### 2. **/api/gebruikers/\<int:id\>**
+### 2. /api/gebruikers/\<int:id\>
 
     - **GET**: Krijg de gebruiker met gegeven `user_id` in JSON-formaat.
     - **PUT**: Pas de gebruiker met gegeven `user_id` aan. Zie `JSON-voorstelling` voor `body` vereisten.
@@ -25,11 +25,11 @@
 
 ## HTTP Requests
 
-### 1. **/api/vakken**
+### 1. /api/vakken
    - **GET**: Krijg een lijst van alle vakken in JSON-formaat.
    - **POST**: Maak een nieuw vak aan. Zie `JSON-voorstelling` voor `body` vereisten.
 
-### 2. **api/vakken/\<int:id\>
+### 2. api/vakken/\<int:id\>
    - **GET**: Krijg het vak met gegeven `vak_id` in JSON-formaat.
    - **PUT**: Pas het vak met gegeven `vak_id` aan. Zie `JSON-voorstelling` voor `body` vereisten.
    - **DELETE**: Verwijder het vak met gegeven `vak_id`
