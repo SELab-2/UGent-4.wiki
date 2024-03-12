@@ -10,8 +10,8 @@
 
 ### 2. /api/gebruikers/\<int:id\>
 
-    - **GET**: Krijg de gebruiker met gegeven `user_id` in JSON-formaat.
-    - **PUT**: Pas de gebruiker met gegeven `user_id` aan. Zie `JSON-voorstelling` voor `body` vereisten.
+   - **GET**: Krijg de gebruiker met gegeven `user_id` in JSON-formaat.
+   - **PUT**: Pas de gebruiker met gegeven `user_id` aan. Zie `JSON-voorstelling` voor `body` vereisten.
 
 ## JSON-voorstelling:
 ```
