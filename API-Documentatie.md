@@ -6,7 +6,7 @@
 
    - **GET**: Geeft een JSON lijst met alle gebruikers terug.
       - Parameters:
-```is_lesgever=<bool>: Filtert gebruikers op lesgevers of studenten```
+         - `is_lesgever=<bool>`: Filtert gebruikers op lesgevers of studenten
 
 ### 2. **/api/gebruikers/\<int:id\>**
 
