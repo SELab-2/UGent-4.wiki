@@ -36,9 +36,9 @@
    - **DELETE**: Verwijder het vak met gegeven `vak_id`
 
 ## JSON-voorstelling:
-```
+```py
 {
-    "vak_id": <int>,
+    ("vak_id": <int>,)
     "naam": <string>,
     "studenten": <list[int]>,
     "lesgevers": <list[int]>
@@ -68,7 +68,7 @@
 
 
 ## JSON-voorstelling:
-```json
+```py
 {
     "project_id": <int>,
     "titel": <string>,
@@ -80,24 +80,52 @@
 }
 ```
 
+## Validatie Testen
+   - `deadline` moet na de huidige datum liggen.
 
-GET /api/projecten
+# Indieningen
 
-Geeft een lijst met alle projecten terug.
-Parameters
+## HTTP Requests
 
-    vak=<vak_id>: Filtert projecten op vak.
+### 1. /api/indieningen
+   - **GET**: Krijg een lijst van alle indieningen in JSON-formaat.
+      - Parameters:
+         - `groep=<int>`: Filtert indieningen op hun corresponderende groep.
+   - **POST**: Maak een nieuwe indiening aan. Zie `JSON-voorstelling` voor `body` vereisten.
 
-POST /api/projecten
+### 2. api/indieningen/\<int:id\>
+   - **GET**: Krijg de indiening met gegeven `indiening_id` in JSON-formaat.
+   - **DELETE**: Verwijder de indiening met gegeven `indiening_id`
 
-Maakt een nieuw project aan in de databank.
-GET /api/projecten/int:id
+### 3. api/indiening_bestanden
+   - **GET**: Krijg een lijst van alle indiening bestanden in JSON-formaat.
+      - Parameters:
+         - `indiening=<int>`: Fitlert indiening bestanden op hun corresponderende indiening.
 
-Geeft de informatie in JSON-formaat over het project met het opgegeven ID.
-PUT /api/projecten/int:id
+### 4. api/indiening_bestanden/\<int:id\>
+   - **GET**: Krijg het indiening bestand met gegeven `indiening_bestand_id` in JSON-formaat.
 
-Past het project met het opgegeven ID aan.
-Indieningen
+## JSON-voorstelling:
+```py
+# Indiening 
+{
+   "indiening_id": <int>,
+   "groep": <int>,
+   "tijdstip": <datetime>
+}
+
+# Indiening Bestand
+{
+}
+```
+
+## Validatie Testen
+   - `deadline` moet na de huidige datum liggen.
+
+
+
+
+
 GET /api/indieningen
 
 Geeft een lijst met alle indieningen terug.
