@@ -14,7 +14,7 @@
    - **PUT**: Pas de gebruiker met gegeven `user_id` aan. Zie `JSON-voorstelling` voor `body` vereisten.
 
 ## JSON-voorstelling:
-```
+```py
 {
     "user": <int>,
     "is_lesgever": <bool>
