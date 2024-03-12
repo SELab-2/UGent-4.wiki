@@ -24,12 +24,12 @@ Past de gebruiker met het opgegeven ID aan.
 
 
 ### JSON-voorstelling:
-`
+```
 {
     "user": <int>,
     "is_lesgever": <bool>
 }
-`
+```
 
 ## Vakken
 GET /api/vakken
