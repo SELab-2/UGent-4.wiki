@@ -4,27 +4,16 @@
 
 ### HTTP Requests
 
-> [!NOTE]
-> Useful information that users should know, even when skimming content.
+1. **/api/gebruikers**
 
-1.1 **GET** /api/gebruikers
+   - **GET**: Geeft een JSON lijst met alle gebruikers terug.
+      - Parameters:
+```is_lesgever=<bool>: Filtert gebruikers op lesgevers of studenten```
 
-Geeft een JSON lijst met alle gebruikers terug.
+2.  **/api/gebruikers/<int:id>**
 
-- Parameters
-
-   - `is_lesgever=<bool>: Filtert gebruikers op lesgevers of studenten`
-
-
-2.1 **GET** /api/gebruikers/<int:id>
-
-Geeft de gebruiker terug met gegeven user_id in JSON-formaat.
-
-
-2.2 **PUT** /api/gebruikers/<int:id>
-
-Past de gebruiker met het opgegeven ID aan.
-
+    - **GET**: Geeft de gebruiker terug met gegeven user_id in JSON-formaat.
+    - **PUT**: Past de gebruiker met het opgegeven user_id aan. Zie JSON-voorstelling voor body requirements.
 
 ### JSON-voorstelling:
 ```
@@ -35,7 +24,10 @@ Past de gebruiker met het opgegeven ID aan.
 ```
 
 ## Vakken
-GET /api/vakken
+
+1.1 /api/vakken
+
+1.1 GET /api/vakken
 
 Geeft een lijst met alle vakken terug.
 POST /api/vakken
