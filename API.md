@@ -11,9 +11,11 @@ Parameters
 - is_lesgever=<bool>: Als dit true is, zal de lijst enkel lesgevers bevatten, anders enkel studenten.
 
 2.1 **GET** /api/gebruikers/<int:id>
+
 Geeft de gebruiker terug met gegeven user_id in JSON-formaat.
 
 2.2 **PUT** /api/gebruikers/<int:id>
+
 Past de gebruiker met het opgegeven ID aan.
 
 ### JSON-voorstelling:
