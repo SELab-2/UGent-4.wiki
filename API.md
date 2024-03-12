@@ -8,17 +8,20 @@
 
 Geeft een JSON lijst met alle gebruikers terug.
 
-Parameters
+- Parameters
 
-`is_lesgever=<bool>: Filtert gebruikers op lesgevers of studenten`
+   - `is_lesgever=<bool>: Filtert gebruikers op lesgevers of studenten`
+
 
 2.1 **GET** /api/gebruikers/<int:id>
 
 Geeft de gebruiker terug met gegeven user_id in JSON-formaat.
 
+
 2.2 **PUT** /api/gebruikers/<int:id>
 
 Past de gebruiker met het opgegeven ID aan.
+
 
 ### JSON-voorstelling:
 `
