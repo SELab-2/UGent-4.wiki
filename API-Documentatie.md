@@ -11,6 +11,7 @@
 ### 2. **/api/gebruikers/\<int:id\>**
 
     - **GET**: Geeft de gebruiker terug met gegeven user_id in JSON-formaat.
+
     - **PUT**: Past de gebruiker met het opgegeven user_id aan. Zie JSON-voorstelling voor body requirements.
 
 ## JSON-voorstelling:
