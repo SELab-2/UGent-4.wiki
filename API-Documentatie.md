@@ -38,7 +38,7 @@
 ## JSON-voorstelling:
 ```py
 {
-    ("vak_id": <int>,)
+    ("vak_id": <int>),
     "naam": <string>,
     "studenten": <list[int]>,
     "lesgevers": <list[int]>
@@ -70,12 +70,12 @@
 ## JSON-voorstelling:
 ```py
 {
-    "project_id": <int>,
+    ("project_id": <int>),
     "titel": <string>,
     "beschrijving": <string>,
     "opgave_bestand": <file>,
     "vak": <int>,
-    "max_score": <int> (default=20),
+    ["max_score": <int>, default=20],
     ["deadline": <YYYY-MM-DDTHH:MM>]
 }
 ```
@@ -109,13 +109,17 @@
 ```py
 # Indiening 
 {
-   "indiening_id": <int>,
+   ("indiening_id": <int>),
    "groep": <int>,
-   "tijdstip": <datetime>
+   "indiening_bestanden": <list[file]>,
+   ("tijdstip": <YYYY-MM-DDTHH:MM>)
 }
 
 # Indiening Bestand
 {
+   ("indiening_bestand_id": <int>),
+   "indiening": <int>,
+   "bestand": <file>
 }
 ```
 
