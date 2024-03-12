@@ -47,8 +47,8 @@
 
 ## Validatie Testen
 
-   - Een gebruiker in `studenten` moet `is_lesgever=false` hebben.
-   - Een gebruiker in `lesgevers` moet `is_lesgever=true` hebben.
+   - Een gebruiker in `studenten` moet voldoen aan `is_lesgever=false`.
+   - Een gebruiker in `lesgevers` moet voldoen aan `is_lesgever=true`.
 
 
 # Projecten
@@ -82,6 +82,39 @@
 
 ## Validatie Testen
    - `deadline` moet na de huidige datum liggen.
+
+
+
+# Groepen
+
+## HTTP Requests
+
+### 1. /api/groepen
+   - **GET**: Krijg een lijst van alle groepen in JSON-formaat.
+      - Parameters:
+         - `groep=<int>`: Filtert groepen op hun corresponderende groep.
+         - `student=<int>`: Filter groepen op hun bijhorende studenten. 
+   - **POST**: Maak een nieuwe groep aan. Zie `JSON-voorstelling` voor `body` vereisten.
+
+### 2. api/groepen/\<int:id\>
+   - **GET**: Krijg de groep met gegeven `groep_id` in JSON-formaat.
+   - **PUT**: Pas de groep met gegeven `groep_id` aan. Zie `JSON-voorstelling` voor `body` vereisten.
+   - **DELETE**: Verwijder de groep met gegeven `groep_id`
+
+
+## JSON-voorstelling:
+```py
+{
+    ("groep_id": <int>),
+    "studenten": <list[int]>,
+    "project": <int>
+}
+```
+
+## Validatie Testen
+   - Alle gebruikers in de lijst `studenten` moeten voldoen aan `is_lesgever=false`
+   - Voor een gegeven project mag een student in maximum één groep zitten.
+
 
 # Indieningen
 
@@ -123,25 +156,6 @@
 }
 ```
 
-## Validatie Testen
-   - `deadline` moet na de huidige datum liggen.
-
-
-
-
-
-GET /api/indieningen
-
-Geeft een lijst met alle indieningen terug.
-POST /api/indieningen
-
-Maakt een nieuwe indiening aan in de databank.
-GET /api/indieningen/int:id
-
-Geeft de informatie in JSON-formaat over de indiening met het opgegeven ID.
-PUT /api/indieningen/int:id
-
-Past de indiening met het opgegeven ID aan.
 Scores
 GET /api/scores
 
