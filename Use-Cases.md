@@ -23,7 +23,7 @@ Deze moeten natuurlijk eerst kunnen inloggen.
 
 |            Actie| Student schrijft zich in voor een groep.|
 |----------------:|-|
-|      Preconditie| Student is ingelogd en bevindt zich op de paginga van het vak waarvoor hij/zij een groep moet vormen.|
+|      Preconditie| Student is ingelogd en bevindt zich op de pagina van het vak waarvoor hij/zij een groep moet vormen.|
 |     Postconditie| Student is toegetreden tot een groep. |
 |          Actoren| Student|
 |     Normale flow| 1. Student drukt op de knop om tot een groep toe te treden. <br>2. De student selecteert een groep. <br>3. De student drukt op de knop om tot de groep te betreden. <br>4. De student krijgt een pop-up te zien en moet nogmaals bevestigen. <br>5. De student komt terug op het vakscherm terecht en ziet nu ook zijn groep.|
@@ -31,7 +31,7 @@ Deze moeten natuurlijk eerst kunnen inloggen.
 
 |            Actie| Student verlaat hun groep.|
 |----------------:|-|
-|      Preconditie| Student is ingelogd en bevindt zich op de paginga van het vak waarvoor hij/zij de groep wil verlaten.|
+|      Preconditie| Student is ingelogd en bevindt zich op de pagina van het vak waarvoor hij/zij de groep wil verlaten.|
 |     Postconditie| Student behoort niet meer tot de groep. |
 |          Actoren| Student|
 |     Normale flow| 1. Student drukt op de knop om de groep te verlaten. <br>2. De student krijgt een pop-up te zien en moet bevestigen. <br>3. De student komt op terug op het vakscherm terecht en ziet geen groep meer.|
@@ -42,7 +42,7 @@ Deze moeten natuurlijk eerst kunnen inloggen.
 
 |            Actie| Lesgever maakt een nieuwe opdracht aan.|
 |----------------:|-|
-|      Preconditie| De lesgever is ingelogd en bevindt zich op de pagina van het vak waarvoor een opdracht moet worden aangemaakt.|
+|      Preconditie| De lesgever is ingelogd en bevindt zich op de pagina van het vak waarvoor een opdracht/project moet worden aangemaakt.|
 |     Postconditie| De lesgever heeft succesvol een opdracht aangemaakt voor het vak.|
 |          Actoren| Lesgever|
 |     Normale flow| 1. De lesgever drukt op de knop om een nieuwe opdracht aan te maken. <br>2. De lesgever vult alle gegevens in: beschrijving, deadline... <br>3. De lesgever drukt op de bevestigingsknop. <br>4. De lesgever krijgt een pop-up en moet nogmaals bevestigen dat deze opdracht aangemaakt moet worden. <br>4. De lesgever komt terecht op de opdrachtpagina.|
@@ -112,7 +112,7 @@ Deze moeten natuurlijk eerst kunnen inloggen.
 |     Postconditie| De admin bevindt zich op de gewijzigde pagina van het vak.|
 |          Actoren| Admin|
 |     Normale flow| 1. De admin drukt op de knop om het vak te wijzigen. <br>2. De admin wijzigt de gegevens van het vak. <br>3. De admin drukt op de knop om te wijzigen. <br>4. De admin moet via een pop-up de wijzigingen aan het vak bevestigen.|
-|Alternatieve flow| Wanneer de admin de wijzigingen niet bevestigd, worden er geen wijzigen aan het vak gemaakt.|
+|Alternatieve flow| Wanneer de admin de wijzigingen niet bevestigt, worden er geen wijzigen aan het vak gemaakt.|
 
 |            Actie| Admin verwijdert een vak.|
 |----------------:|-|
