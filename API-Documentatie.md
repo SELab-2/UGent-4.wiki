@@ -24,6 +24,10 @@
 }
 ```
 
+## Validatie Testen
+
+   - Bij het veranderen van het `is_lesgever` veld, moet de gebruiker eerst uit zijn huidige vakken verwijderd zijn.
+
 
 # Vakken
 
@@ -121,6 +125,7 @@
 ## Validatie Testen
    - Alle gebruikers in de lijst `studenten` moeten voldoen aan `is_lesgever=false`
    - Voor een gegeven project mag een student in maximum één groep zitten.
+   - De student moet het het vak volgen van het corresponderend project
 
 
 # Indieningen
