@@ -76,12 +76,14 @@
     "opgave_bestand": <file>,
     "vak": <int>,
     ["max_score": <int>, default=20],
-    ["deadline": <YYYY-MM-DDTHH:MM>]
+    ["deadline": <YYYY-MM-DDTHH:MM>],
+    ["extra_deadline": <YYYY-MM-DDTHH:MM>]
 }
 ```
 
 ## Validatie Testen
    - `deadline` moet na de huidige datum liggen.
+   - `extra_deadline` moet na de eerste deadline liggen
 
 
 
