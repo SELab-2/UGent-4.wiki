@@ -132,29 +132,21 @@
    - **GET**: Krijg de indiening met gegeven `indiening_id` in JSON-formaat.
    - **DELETE**: Verwijder de indiening met gegeven `indiening_id`
 
-### 3. api/indiening_bestanden
-   - **GET**: Krijg een lijst van alle indiening bestanden in JSON-formaat.
-      - Parameters:
-         - `indiening=<int>`: Fitlert indiening bestanden op hun corresponderende indiening.
-
-### 4. api/indiening_bestanden/\<int:id\>
-   - **GET**: Krijg het indiening bestand met gegeven `indiening_bestand_id` in JSON-formaat.
-
 ## JSON-voorstelling:
 ```py
 # Indiening 
 {
    ("indiening_id": <int>),
    "groep": <int>,
-   "indiening_bestanden": <list[file]>,
+   "indiening_bestanden": [
+      {
+         ("indiening_bestand_id": <int>),
+         "indiening": <int>,
+         "bestand": <file>
+      },
+      ...
+   ],
    ("tijdstip": <YYYY-MM-DDTHH:MM>)
-}
-
-# Indiening Bestand
-{
-   ("indiening_bestand_id": <int>),
-   "indiening": <int>,
-   "bestand": <file>
 }
 ```
 
