@@ -17,7 +17,10 @@
 ```py
 {
     "user": <int>,
-    "is_lesgever": <bool>
+    "is_lesgever": <bool>,
+    "first_name": <string>,
+    "last_name": <string>,
+    "email": <email>
 }
 ```
 
