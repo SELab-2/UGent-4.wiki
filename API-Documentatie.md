@@ -79,8 +79,10 @@
     "opgave_bestand": <file>,
     "vak": <int>,
     ["max_score": <int>, default=20],
-    ["deadline": <YYYY-MM-DDTHH:MM>],
-    ["extra_deadline": <YYYY-MM-DDTHH:MM>]
+    ["deadline": <YYYY-MM-DDTHH:MM>, default=null],
+    ["extra_deadline": <YYYY-MM-DDTHH:MM>, default=null],
+    ["zichtbaar": <bool>, default=true],
+    ["gearchiveerd": <bool>, default=false]
 }
 ```
 
