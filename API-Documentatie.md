@@ -141,6 +141,8 @@
 {
    ("indiening_id": <int>),
    "groep": <int>,
+   ("tijdstip": <YYYY-MM-DDTHH:MM>),
+   "status": <bool>,
    "indiening_bestanden": [
       {
          ("indiening_bestand_id": <int>),
@@ -148,8 +150,7 @@
          "bestand": <file>
       },
       ...
-   ],
-   ("tijdstip": <YYYY-MM-DDTHH:MM>)
+   ]
 }
 ```
 
