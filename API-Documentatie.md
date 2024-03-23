@@ -92,7 +92,40 @@
 
 ## Validatie Testen
    - `deadline` moet na de huidige datum liggen.
-   - `extra_deadline` moet na de eerste deadline liggen
+   - `extra_deadline` moet na de eerste deadline liggen.
+   - `vak` mag niet aangepast worden bij een PUT request.
+
+
+# Restricties
+
+## HTTP Requests
+
+### 1. /api/restricties
+   - **GET**: Krijg een lijst van alle restricties in JSON-formaat.
+      - Parameters:
+         - `project=<int>`: Filtert restricties op hun corresponderend project.
+         - `moet_slagen=<bool>`: Filtert restricties op als ze al dan niet moeten slagen.
+   - **POST**: Maak een nieuwe restrictie aan. Zie `JSON-voorstelling` voor `body` vereisten.
+
+### 2. api/restricties/\<int:id\>
+   - **GET**: Krijg de restricite met gegeven `restrictie_id` in JSON-formaat.
+   - **PUT**: Pas de restrictie met gegeven `restrictie_id` aan. Zie `JSON-voorstelling` voor `body` vereisten.
+   - **DELETE**: Verwijder de restrictie met gegeven `restrictie_id`
+
+
+## JSON-voorstelling:
+```py
+{
+    ("restrictie_id": <int>),
+    "project": <int>,
+    "script": <file>,
+    "moet_slagen": <bool>,
+}
+```
+
+## Validatie Testen
+   - `script` moet een Python of Shell file zijn. 
+   - `project` mag niet aangepast worden bij een PUT request.
 
 
 
@@ -125,7 +158,8 @@
 ## Validatie Testen
    - Alle gebruikers in de lijst `studenten` moeten voldoen aan `is_lesgever=false`
    - Voor een gegeven project mag een student in maximum één groep zitten.
-   - De student moet het het vak volgen van het corresponderend project
+   - De student moet het het vak volgen van het corresponderend project.
+   - `project` mag niet aangepast worden bij een PUT request.
 
 
 # Indieningen
@@ -144,7 +178,6 @@
 
 ## JSON-voorstelling:
 ```py
-# Indiening 
 {
    ("indiening_id": <int>),
    "groep": <int>,
@@ -160,6 +193,9 @@
    ]
 }
 ```
+
+## Validatie Testen
+   - `groep` mag niet aangepast worden bij een PUT request
 
 # Scores
 
@@ -188,4 +224,5 @@
 ## Validatie Testen
    - `score` moet onder de `max_score` van het project liggen.
    - Elke indiening kan maximum één score krijgen.
+   - `indiening` mag niet aangepast worden bij een PUT request.
 
