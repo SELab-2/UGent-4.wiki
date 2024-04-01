@@ -83,6 +83,7 @@
     "opgave_bestand": <file>,
     "vak": <int>,
     ["max_score": <int>, default=20],
+    ["max_groep_grootte": <int>, default=1],
     ["deadline": <YYYY-MM-DDTHH:MM>, default=null],
     ["extra_deadline": <YYYY-MM-DDTHH:MM>, default=null],
     ["zichtbaar": <bool>, default=true],
