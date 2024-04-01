@@ -183,7 +183,8 @@
    ("indiening_id": <int>),
    "groep": <int>,
    ("tijdstip": <YYYY-MM-DDTHH:MM>),
-   "status": <bool>,
+   ("status": <int>, choices=[-1 (=FAIL), 0 (=PENDING), 1 (=PASSED)]),
+   ("result": <string>),
    "indiening_bestanden": [
       {
          ("indiening_bestand_id": <int>),
