@@ -1,15 +1,34 @@
 # Ugent-4
 Welkom bij de UGent-4 wiki!
 
-## Het team:
-- Alexandre Paice (Groeps Leider) (Frontend | Backend)
-- Arnout Allaert (Testing)
-- Ben De Meurichy (Frontend)
-- Elias Meynckens (Klant Communicatie) (Frontend)
-- Gus Vanpoucke (Frontend)
-- Mathis De Witte (Server Admin) (Backend)
-- Robbe Schildermans (Frontend)
-- Timon Coucke (Technische Lead) (Backend)
+## Team:
+
+### Groeps Leider
+- Alexandre Paice
+
+### Server Admin
+- Mathis De Witte
+
+### Technical Lead
+- Timon Coucke
+
+### Klant Communicatie
+- Elias Meynckens
+
+### Testing
+- Arnout Allaert
+
+### Backend
+- Alexandre Paice
+- Mathis De Witte
+- Timon Coucke
+
+### Frontend
+- Ben De Meurichy
+- Elias Meynckens
+- Gus Vanpoucke
+- Alexandre Paice
+- Robbe Schildermans
 
 # Frontend
 
