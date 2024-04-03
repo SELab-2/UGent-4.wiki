@@ -2,16 +2,21 @@
 
 ## HTTP Requests
 
-### 1. /api/gebruikers
+### 1. /api/gebruikers/
 
    - **GET**: Krijg een lijst van alle gebruikers in JSON-formaat.
       - Parameters:
          - `is_lesgever=<bool>`: Filtert gebruikers op lesgevers of studenten
 
-### 2. /api/gebruikers/\<int:id\>
+### 2. /api/gebruikers/\<int:id\>/
 
    - **GET**: Krijg de gebruiker met gegeven `user_id` in JSON-formaat.
    - **PUT**: Pas de gebruiker met gegeven `user_id` aan. Zie `JSON-voorstelling` voor `body` vereisten.
+
+### 3. /api/gebruikers/me/
+
+   - **GET**: Krijg je eigen gebruiker in JSON-formaat.
+
 
 ## JSON-voorstelling:
 ```py
@@ -33,11 +38,11 @@
 
 ## HTTP Requests
 
-### 1. /api/vakken
+### 1. /api/vakken/
    - **GET**: Krijg een lijst van alle vakken in JSON-formaat.
    - **POST**: Maak een nieuw vak aan. Zie `JSON-voorstelling` voor `body` vereisten.
 
-### 2. api/vakken/\<int:id\>
+### 2. api/vakken/\<int:id\>/
    - **GET**: Krijg het vak met gegeven `vak_id` in JSON-formaat.
    - **PUT**: Pas het vak met gegeven `vak_id` aan. Zie `JSON-voorstelling` voor `body` vereisten.
    - **DELETE**: Verwijder het vak met gegeven `vak_id`
@@ -62,13 +67,13 @@
 
 ## HTTP Requests
 
-### 1. /api/projecten
+### 1. /api/projecten/
    - **GET**: Krijg een lijst van alle projecten in JSON-formaat.
       - Parameters:
          - `vak=<int>`: Filtert projecten op hun corresponderend vak.
    - **POST**: Maak een nieuw project aan. Zie `JSON-voorstelling` voor `body` vereisten.
 
-### 2. api/projecten/\<int:id\>
+### 2. api/projecten/\<int:id\>/
    - **GET**: Krijg het project met gegeven `project_id` in JSON-formaat.
    - **PUT**: Pas het project met gegeven `project_id` aan. Zie `JSON-voorstelling` voor `body` vereisten.
    - **DELETE**: Verwijder het project met gegeven `project_id`
@@ -101,14 +106,14 @@
 
 ## HTTP Requests
 
-### 1. /api/restricties
+### 1. /api/restricties/
    - **GET**: Krijg een lijst van alle restricties in JSON-formaat.
       - Parameters:
          - `project=<int>`: Filtert restricties op hun corresponderend project.
          - `moet_slagen=<bool>`: Filtert restricties op als ze al dan niet moeten slagen.
    - **POST**: Maak een nieuwe restrictie aan. Zie `JSON-voorstelling` voor `body` vereisten.
 
-### 2. api/restricties/\<int:id\>
+### 2. api/restricties/\<int:id\>/
    - **GET**: Krijg de restricite met gegeven `restrictie_id` in JSON-formaat.
    - **PUT**: Pas de restrictie met gegeven `restrictie_id` aan. Zie `JSON-voorstelling` voor `body` vereisten.
    - **DELETE**: Verwijder de restrictie met gegeven `restrictie_id`
@@ -134,14 +139,14 @@
 
 ## HTTP Requests
 
-### 1. /api/groepen
+### 1. /api/groepen/
    - **GET**: Krijg een lijst van alle groepen in JSON-formaat.
       - Parameters:
          - `groep=<int>`: Filtert groepen op hun corresponderende groep.
          - `student=<int>`: Filter groepen op hun bijhorende studenten. 
    - **POST**: Maak een nieuwe groep aan. Zie `JSON-voorstelling` voor `body` vereisten.
 
-### 2. api/groepen/\<int:id\>
+### 2. api/groepen/\<int:id\>/
    - **GET**: Krijg de groep met gegeven `groep_id` in JSON-formaat.
    - **PUT**: Pas de groep met gegeven `groep_id` aan. Zie `JSON-voorstelling` voor `body` vereisten.
    - **DELETE**: Verwijder de groep met gegeven `groep_id`
@@ -167,13 +172,13 @@
 
 ## HTTP Requests
 
-### 1. /api/indieningen
+### 1. /api/indieningen/
    - **GET**: Krijg een lijst van alle indieningen in JSON-formaat.
       - Parameters:
          - `groep=<int>`: Filtert indieningen op hun corresponderende groep.
    - **POST**: Maak een nieuwe indiening aan. Zie `JSON-voorstelling` voor `body` vereisten.
 
-### 2. api/indieningen/\<int:id\>
+### 2. api/indieningen/\<int:id\>/
    - **GET**: Krijg de indiening met gegeven `indiening_id` in JSON-formaat.
    - **DELETE**: Verwijder de indiening met gegeven `indiening_id`
 
@@ -203,13 +208,13 @@
 
 ## HTTP Requests
 
-### 1. /api/scores
+### 1. /api/scores/
    - **GET**: Krijg een lijst van alle scores in JSON-formaat.
       - Parameters:
          - `indiening=<int>`: Filtert scores op hun corresponderende indiening.
    - **POST**: Maak een nieuwe score aan. Zie `JSON-voorstelling` voor `body` vereisten.
 
-### 2. api/scores/\<int:id\>
+### 2. api/scores/\<int:id\>/
    - **GET**: Krijg de score met gegeven `score_id` in JSON-formaat.
    - **PUT**: Pas de score met gegeven `score_id` aan. Zie `JSON-voorstelling` voor `body` vereisten.
    - **DELETE**: Verwijder de score met gegeven `score_id`
