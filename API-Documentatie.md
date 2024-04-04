@@ -142,7 +142,7 @@
 ### 1. /api/groepen/
    - **GET**: Krijg een lijst van alle groepen in JSON-formaat.
       - Parameters:
-         - `groep=<int>`: Filtert groepen op hun corresponderende groep.
+         - `project=<int>`: Filtert groepen op hun corresponderend project.
          - `student=<int>`: Filter groepen op hun bijhorende studenten. 
    - **POST**: Maak een nieuwe groep aan. Zie `JSON-voorstelling` voor `body` vereisten.
 
