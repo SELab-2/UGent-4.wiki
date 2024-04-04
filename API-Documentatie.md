@@ -176,6 +176,8 @@
    - **GET**: Krijg een lijst van alle indieningen in JSON-formaat.
       - Parameters:
          - `groep=<int>`: Filtert indieningen op hun corresponderende groep.
+         - `project=<int>`: Filtert indieningen op hun corresponderend project.
+         - `vak=<int>`: Filtert indieningen op hun corresponderend vak.
    - **POST**: Maak een nieuwe indiening aan. Zie `JSON-voorstelling` voor `body` vereisten.
 
 ### 2. api/indieningen/\<int:id\>/
