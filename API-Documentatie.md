@@ -21,17 +21,19 @@
 ## JSON-voorstelling:
 ```py
 {
-    "user": <int>,
+    ("user": <int>),
     "is_lesgever": <bool>,
-    "first_name": <string>,
-    "last_name": <string>,
-    "email": <email>
+    ("first_name": <string>),
+    ("last_name": <string>),
+    ("email": <email>),
+    "gepinde_vakken": <list[int]>
 }
 ```
 
 ## Validatie Testen
 
    - Bij het veranderen van het `is_lesgever` veld, moet de gebruiker eerst uit zijn huidige vakken verwijderd zijn.
+   - De gebruiker moet deel uitmaken van alle gepinde vakken
 
 
 # Vakken
