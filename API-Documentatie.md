@@ -11,7 +11,8 @@
 ### 2. /api/gebruikers/\<int:id\>/
 
    - **GET**: Krijg de gebruiker met gegeven `user_id` in JSON-formaat.
-   - **PUT**: Pas de gebruiker met gegeven `user_id` aan. Zie `JSON-voorstelling` voor `body` vereisten.
+   - **PUT**, **PATCH**: Pas de gebruiker met gegeven `user_id` aan. Zie `JSON-voorstelling` voor `body` vereisten.
+
 
 ### 3. /api/gebruikers/me/
 
@@ -46,7 +47,7 @@
 
 ### 2. api/vakken/\<int:id\>/
    - **GET**: Krijg het vak met gegeven `vak_id` in JSON-formaat.
-   - **PUT**: Pas het vak met gegeven `vak_id` aan. Zie `JSON-voorstelling` voor `body` vereisten.
+   - **PUT**, **PATCH**: Pas het vak met gegeven `vak_id` aan. Zie `JSON-voorstelling` voor `body` vereisten.
    - **DELETE**: Verwijder het vak met gegeven `vak_id`
 
 ## JSON-voorstelling:
@@ -77,7 +78,7 @@
 
 ### 2. api/projecten/\<int:id\>/
    - **GET**: Krijg het project met gegeven `project_id` in JSON-formaat.
-   - **PUT**: Pas het project met gegeven `project_id` aan. Zie `JSON-voorstelling` voor `body` vereisten.
+   - **PUT**, **PATCH**: Pas het project met gegeven `project_id` aan. Zie `JSON-voorstelling` voor `body` vereisten.
    - **DELETE**: Verwijder het project met gegeven `project_id`
 
 ### 3. api/projecten/\<int:id\>/opgave_bestand/
@@ -119,7 +120,7 @@
 
 ### 2. api/restricties/\<int:id\>/
    - **GET**: Krijg de restricite met gegeven `restrictie_id` in JSON-formaat.
-   - **PUT**: Pas de restrictie met gegeven `restrictie_id` aan. Zie `JSON-voorstelling` voor `body` vereisten.
+   - **PUT**, **PATCH**: Pas de restrictie met gegeven `restrictie_id` aan. Zie `JSON-voorstelling` voor `body` vereisten.
    - **DELETE**: Verwijder de restrictie met gegeven `restrictie_id`
 
 ### 3. api/restricties/\<int:id\>/script/
@@ -155,7 +156,7 @@
 
 ### 2. api/groepen/\<int:id\>/
    - **GET**: Krijg de groep met gegeven `groep_id` in JSON-formaat.
-   - **PUT**: Pas de groep met gegeven `groep_id` aan. Zie `JSON-voorstelling` voor `body` vereisten.
+   - **PUT**, **PATCH**: Pas de groep met gegeven `groep_id` aan. Zie `JSON-voorstelling` voor `body` vereisten.
    - **DELETE**: Verwijder de groep met gegeven `groep_id`
 
 
@@ -228,7 +229,7 @@
 
 ### 2. api/scores/\<int:id\>/
    - **GET**: Krijg de score met gegeven `score_id` in JSON-formaat.
-   - **PUT**: Pas de score met gegeven `score_id` aan. Zie `JSON-voorstelling` voor `body` vereisten.
+   - **PUT**, **PATCH**: Pas de score met gegeven `score_id` aan. Zie `JSON-voorstelling` voor `body` vereisten.
    - **DELETE**: Verwijder de score met gegeven `score_id`
 
 ## JSON-voorstelling:
