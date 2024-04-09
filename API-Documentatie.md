@@ -80,6 +80,8 @@
    - **PUT**: Pas het project met gegeven `project_id` aan. Zie `JSON-voorstelling` voor `body` vereisten.
    - **DELETE**: Verwijder het project met gegeven `project_id`
 
+### 3. api/projecten/\<int:id\>/opgave_bestand/
+   - **GET**: Download het opgave bestand van het project met gegeven `project_id`.
 
 ## JSON-voorstelling:
 ```py
@@ -119,6 +121,9 @@
    - **GET**: Krijg de restricite met gegeven `restrictie_id` in JSON-formaat.
    - **PUT**: Pas de restrictie met gegeven `restrictie_id` aan. Zie `JSON-voorstelling` voor `body` vereisten.
    - **DELETE**: Verwijder de restrictie met gegeven `restrictie_id`
+
+### 3. api/restricties/\<int:id\>/script/
+   - **GET**: Download het script van de restrictie met gegeven `restrictie_id`.
 
 
 ## JSON-voorstelling:
@@ -185,6 +190,9 @@
 ### 2. api/indieningen/\<int:id\>/
    - **GET**: Krijg de indiening met gegeven `indiening_id` in JSON-formaat.
    - **DELETE**: Verwijder de indiening met gegeven `indiening_id`
+
+### 3. api/indieningen/\<int:id\>/indiening_bestanden/
+   - **GET**: Download alle indiening_bestanden in een zip file van de indiening met gegeven `indiening_id`.
 
 ## JSON-voorstelling:
 ```py
