@@ -174,6 +174,7 @@
    - Voor een gegeven project mag een student in maximum één groep zitten.
    - De student moet het het vak volgen van het corresponderend project.
    - `project` mag niet aangepast worden bij een PUT request.
+   - Het aantal studenten moet lager of gelijk zijn aan de `max_groep_grootte` van het `project`
 
 
 # Indieningen
