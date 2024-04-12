@@ -12,3 +12,17 @@ Als je op het icoontje van je profiel klikt, kan je dingen doen zoals de taal in
 
 <img src="https://github.com/mathis2003/sel_wiki_resources/blob/main/profiel_knop.png" width="300">
 
+# Course page
+
+Op de vak pagina staat een kort overzicht van de projecten met wat metadata. Als je op een rij uit de lijst klikt wordt je doorverwezen naar de [project pagina]().
+
+<img src="https://github.com/mathis2003/sel_wiki_resources/blob/main/vak_pagina.png" width="800">
+
+# Project page
+Op de projectpagina kan je de opgave, de deadline en een lijst van je indieningen zien. Je kan op een indiening 
+
+<img src="https://github.com/mathis2003/sel_wiki_resources/blob/main/project_page_1.png" width="800">
+
+Onderaan de pagina is er een knop om nieuwe indieningen te maken.
+
+<img src="https://github.com/mathis2003/sel_wiki_resources/blob/main/project_page_2.png" width="800">
