@@ -40,6 +40,8 @@ Welkom bij de UGent-4 wiki!
 ### De frontend lokaal runnen:
 Ga naar de UGent-4/frontend/frontend folder. Run het commando: ```npm run dev```. Normaal kan je nu naar de url `http://localhost:5173/` surfen in je browser en de frontend zien.
 
+### Testen:
+
 - WIP
 
 # Backend
