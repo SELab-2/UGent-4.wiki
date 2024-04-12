@@ -26,3 +26,7 @@ Op de projectpagina kan je de opgave, de deadline en een lijst van je indieninge
 Onderaan de pagina is er een knop om nieuwe indieningen te maken.
 
 <img src="https://github.com/mathis2003/sel_wiki_resources/blob/main/project_page_2.png" width="800">
+
+Je kan ook op de id van de indieningen klikken om de details ervan te zien.
+
+<img src="https://github.com/mathis2003/sel_wiki_resources/blob/main/submission_page.png" width="800">
