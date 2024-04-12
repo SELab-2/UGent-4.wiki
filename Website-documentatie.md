@@ -31,6 +31,8 @@ Door rechtsonder op de plus-knop te duwen kan de lesgever ook nieuwe opdrachten 
 <img src="https://github.com/mathis2003/sel_wiki_resources/blob/main/assignment_creation.png" width="800">
 
 # Project page
+
+## Student
 Op de projectpagina kan je de opgave, de deadline en een lijst van je indieningen zien. Je kan op een indiening 
 
 <img src="https://github.com/mathis2003/sel_wiki_resources/blob/main/project_page_1.png" width="800">
@@ -42,3 +44,10 @@ Onderaan de pagina is er een knop om nieuwe indieningen te maken.
 Je kan ook op de id van de indieningen klikken om de details ervan te zien.
 
 <img src="https://github.com/mathis2003/sel_wiki_resources/blob/main/submission_page.png" width="800">
+
+## Lesgever
+
+Bij de lesgever ziet de pagina er grotendeels hetzelfde uit al voor de student. Maar de lesgever krijgt een lijst van studenten met hun laatste indiening. De lesgever kan deze indieningen downloaden en punten geven.
+ 
+<img src="https://github.com/mathis2003/sel_wiki_resources/blob/main/teacher_project_page.png" width="800">
+
