@@ -51,3 +51,7 @@ Bij de lesgever ziet de pagina er grotendeels hetzelfde uit al voor de student. 
  
 <img src="https://github.com/mathis2003/sel_wiki_resources/blob/main/teacher_project_page.png" width="800">
 
+Bovendien kan een lesgever ook nog de opdracht aanpassen met een beschrijving, restricties, deadline, enz ...
+
+<img src="https://github.com/mathis2003/sel_wiki_resources/blob/main/assignment_edit_page.png" width="800">
+
