@@ -14,9 +14,21 @@ Als je op het icoontje van je profiel klikt, kan je dingen doen zoals de taal in
 
 # Course page
 
+## Student
+
 Op de vak pagina staat een kort overzicht van de projecten met wat metadata. Als je op een rij uit de lijst klikt wordt je doorverwezen naar de [project pagina]().
 
 <img src="https://github.com/mathis2003/sel_wiki_resources/blob/main/vak_pagina.png" width="800">
+
+## Lesgever
+
+De lesgever krijgt dezelfde pagina, maar met controle over de inhoud ervan.
+
+<img src="https://github.com/mathis2003/sel_wiki_resources/blob/main/teacher_course_page.png" width="800">
+
+Door rechtsonder op de plus-knop te duwen kan de lesgever ook nieuwe opdrachten aanmaken.
+
+<img src="https://github.com/mathis2003/sel_wiki_resources/blob/main/assignment_creation.png" width="800">
 
 # Project page
 Op de projectpagina kan je de opgave, de deadline en een lijst van je indieningen zien. Je kan op een indiening 
