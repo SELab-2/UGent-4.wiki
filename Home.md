@@ -32,6 +32,14 @@ Welkom bij de UGent-4 wiki!
 
 # Frontend
 
+## Hoe runnen?
+
+### Benodigdheden:
+- Je zal bepaalde node modules moeten installeren. Dit kan je gemakkelijk doen in één keer. Ga naar de UGent-4/frontend/frontend folder. Run dan het commando `npm i`.
+
+### De frontend lokaal runnen:
+Ga naar de UGent-4/frontend/frontend folder. Run het commando: ```npm run dev```. Normaal kan je nu naar de url `http://localhost:5173/` surfen in je browser en de frontend zien.
+
 - WIP
 
 # Backend
