@@ -6,7 +6,7 @@ Je zal eerst een inlogscherm krijgen. Als je op "inloggen" klikt dan zal je ofwe
 # Homepage
 Op deze pagina kan je je vakken zien, en erop doorklikken om naar hun respectievelijke pagina's te gaan. Er staat in de kaart van een vak ook een handig klein overzichtje van je laatste indieningen. Bovenaan staat er ook nog een knop die je oude vakken kan tonen. Aan de rechterkant, kan men een kleine kalender terugvinden, waarop de data van de deadlines van alle projecten staan aangeduid. Het is mogelijk om hier terug naar te navigeren vanuit eender welke pagina, door op het logo van 'Ghent University' (linksboven) te klikken.
 
-<img src="https://github.com/mathis2003/sel_wiki_resources/blob/main/home_pagina.png" width="800">
+<img src="https://github.com/sPAICEcake/sel_wiki_resources/blob/main/mainPage.png" width="800">
 
 Als je op het icoontje van je profiel klikt, kan je de taal instellen of uitloggen.
 
@@ -28,7 +28,7 @@ De lesgever krijgt dezelfde pagina, maar met controle over de inhoud ervan. Zo b
 
 Door rechtsonder op de plus-knop te duwen kan de lesgever ook nieuwe opdrachten aanmaken.
 
-<img src="https://github.com/mathis2003/sel_wiki_resources/blob/main/assignment_creation.png" width="800">
+<img src="https://github.com/sPAICEcake/sel_wiki_resources/blob/main/addChangeAssingment.png" width="800">
 
 # Project page
 
@@ -39,18 +39,18 @@ Op de projectpagina kan je de opgave, de deadline en een lijst van je indieninge
 
 Onderaan de pagina zijn er een knoppen om een nieuwe indiening te maken. Door op de 'upload' knop te drukken, zal er een bestandskiezer openen, waarin je het bestand dat je wenst in te dienen moet selecteren. Door nadien de 'Bevestig upload' knop te gebruiken, zal de indiening uitgevoerd worden. 
 
-<img src="https://github.com/mathis2003/sel_wiki_resources/blob/main/project_page_2.png" width="800">
+<img src="https://github.com/sPAICEcake/sel_wiki_resources/blob/main/assingmentPage.png" width="800">
 
 
 ## Lesgever
 
 Bij de lesgever ziet de pagina er grotendeels hetzelfde uit al voor de student. Maar de lesgever krijgt een lijst van studenten met hun laatste indiening. De lesgever kan deze indieningen downloaden en punten geven.
  
-<img src="https://github.com/mathis2003/sel_wiki_resources/blob/main/teacher_project_page.png" width="800">
+<img src="https://github.com/sPAICEcake/sel_wiki_resources/blob/main/assingmentPage_teacher.png" width="800">
 
 Bovendien kan een lesgever ook nog de opdracht aanpassen met een beschrijving, restricties, deadline, enz ...
 
-<img src="https://github.com/mathis2003/sel_wiki_resources/blob/main/assignment_edit_page.png" width="800">
+<img src="https://github.com/sPAICEcake/sel_wiki_resources/blob/main/addChangeAssignment.png" width="800">
 
 # Submission page
 Deze pagina ziet er hetzelfde uit, voor zowel student als lesgever. Op de deze pagina kan je de details van de opdracht raadplegen, maar ook de ingediende bestanden downloaden en kijken of de indiening geslaagd is voor de minimumvereisten.
@@ -61,6 +61,9 @@ Deze pagina ziet er hetzelfde uit, voor zowel student als lesgever. Op de deze p
 ## Lesgever
 Deze pagina is enkel zichtbaar voor de lesgever, en laat deze toe om groepen voor opdrachten te beheren.
 
+<img src="https://github.com/sPAICEcake/sel_wiki_resources/blob/main/groupsPage.png" width="800">
+
 # Scores page
 
 ## Lesgever
+<img src="https://github.com/sPAICEcake/sel_wiki_resources/blob/main/scoresPage.png" width="800">
