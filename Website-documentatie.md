@@ -28,7 +28,8 @@ De lesgever krijgt dezelfde pagina, maar met controle over de inhoud ervan. Zo b
 
 Door rechtsonder op de plus-knop te duwen kan de lesgever ook nieuwe opdrachten aanmaken.
 
-<img src="https://github.com/sPAICEcake/sel_wiki_resources/blob/main/addChangeAssingment.png" width="800">
+<img src="https://github.com/sPAICEcake/sel_wiki_resources/blob/43c1424dc9dc724c033cd0f8f7175bb38d86e653/addChangeAssignment.png" width="800">
+
 Hiervoor dient men een naam, een deadline, een eventuele extra deadline (BST) en een beschrijving mee te geven. Het is ook mogelijk om een opgave bestand up te loaden. Ook eventuele restrictietesten, waaraan de indiening dient te voldoen, kunnen hier meegegeven worden. Als laatste is het mogelijk om het aantal punten waarop de opdracht staat, aan te passen. Om al deze gegevens allemaal op te slaan, druk je op de 'save'-knop rechts onderaan. 
 
 # Project page
@@ -40,18 +41,18 @@ Op de projectpagina kan je de opgave, de deadline en een lijst van je indieninge
 
 Onderaan de pagina zijn er een knoppen om een nieuwe indiening te maken. Door op de 'upload' knop te drukken, zal er een bestandskiezer openen, waarin je het bestand dat je wenst in te dienen moet selecteren. Door nadien de 'Bevestig upload' knop te gebruiken, zal de indiening uitgevoerd worden. 
 
-<img src="https://github.com/sPAICEcake/sel_wiki_resources/blob/main/assingmentPage.png" width="800">
+<img src="https://github.com/sPAICEcake/sel_wiki_resources/blob/43c1424dc9dc724c033cd0f8f7175bb38d86e653/assignmentPage.png" width="800">
 
 
 ## Lesgever
 
 Bij de lesgever ziet de pagina er grotendeels hetzelfde uit als voor de student. Maar de lesgever krijgt een lijst van studenten met hun laatste indiening. De lesgever kan deze indieningen 1 per 1 downloaden, via de downloadknop naast elke indiening, of in 1 keer alle indiening in 1 grote zip file opvragen, door op de 'Exporteer Indieningen'-knop te drukken. Om punten te geven, drukt men op de 'Scores Aanpassen' knop, waarna men terecht komt op de [score pagina](https://github.com/SELab-2/UGent-4/wiki/Website-documentatie#scores-page).
  
-<img src="https://github.com/sPAICEcake/sel_wiki_resources/blob/main/assingmentPage_teacher.png" width="800">
+<img src="https://github.com/sPAICEcake/sel_wiki_resources/blob/43c1424dc9dc724c033cd0f8f7175bb38d86e653/assignmentPage_teacher.png" width="800">
 
 Bovendien kan een lesgever ook nog de opdracht aanpassen door op het potlood-icoontje te drukken naast de naam van de opdracht.
 
-<img src="https://github.com/sPAICEcake/sel_wiki_resources/blob/main/addChangeAssignment.png" width="800">
+<img src="https://github.com/sPAICEcake/sel_wiki_resources/blob/43c1424dc9dc724c033cd0f8f7175bb38d86e653/addChangeAssignment.png" width="800">
 
 # Submission page
 Deze pagina ziet er hetzelfde uit, voor zowel student als lesgever. Op de deze pagina kan je de details van de opdracht raadplegen, maar ook de ingediende bestanden downloaden en kijken of de indiening geslaagd is voor de minimumvereisten.
@@ -62,11 +63,11 @@ Deze pagina ziet er hetzelfde uit, voor zowel student als lesgever. Op de deze p
 ## Lesgever
 Deze pagina is enkel zichtbaar voor de lesgever, en laat deze toe om groepen voor opdrachten te beheren. Zo kan ervoor gekozen worden om willekeurige groepen te maken, of om studenten te laten kiezen. Het aantal studenten per groep kan aangepast worden en aan student kan handmatig in een groep gestoken worden of uit een groep verwijderd worden.
 
-<img src="https://github.com/sPAICEcake/sel_wiki_resources/blob/main/groupsPage.png" width="800">
+<img src="https://github.com/sPAICEcake/sel_wiki_resources/blob/43c1424dc9dc724c033cd0f8f7175bb38d86e653/groupsPage_teacher.png" width="800">
 
 # Scores page
 
 ## Lesgever
 Deze pagina laat toe om elke indiening van een project een bepaalde score te geven. Hiervoor is het mogelijk om elke indiening apart een score te geven, of om een CSV-file te uploaden, die alle scores bevat. Om alles op te slaan, druk je op de 'save' knop rechts onderaan. Ten slotte kunnen alle indieningen hier ook nog in 1 grote zip file gedownload worden, dankzij de 'Exporteer Indieningen' knop.
 
-<img src="https://github.com/sPAICEcake/sel_wiki_resources/blob/main/scoresPage.png" width="800">
+<img src="https://github.com/sPAICEcake/sel_wiki_resources/blob/43c1424dc9dc724c033cd0f8f7175bb38d86e653/scorePage_teacher.png" width="800">
