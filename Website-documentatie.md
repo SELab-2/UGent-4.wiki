@@ -8,7 +8,7 @@ Op deze pagina kan je je vakken zien, en erop doorklikken om naar hun respectiev
 
 <img src="https://github.com/mathis2003/sel_wiki_resources/blob/main/home_pagina.png" width="800">
 
-Als je op het icoontje van je profiel klikt, kan je dingen doen zoals de taal instellen en uitloggen.
+Als je op het icoontje van je profiel klikt, kan je de taal instellen of uitloggen.
 
 <img src="https://github.com/mathis2003/sel_wiki_resources/blob/main/profiel_knop.png" width="300">
 
@@ -22,7 +22,7 @@ Op de vak pagina staat een kort overzicht van de projecten met wat metadata. Als
 
 ## Lesgever
 
-De lesgever krijgt dezelfde pagina, maar met controle over de inhoud ervan.
+De lesgever krijgt dezelfde pagina, maar met controle over de inhoud ervan. Zo bevat elke opdracht 3 extra knoppen, waardoor de zichtbaarheid kan aangepast worden en het project gearchiveerd of verwijderd kan worden. 
 
 <img src="https://github.com/mathis2003/sel_wiki_resources/blob/main/teacher_course_page.png" width="800">
 
@@ -33,17 +33,14 @@ Door rechtsonder op de plus-knop te duwen kan de lesgever ook nieuwe opdrachten 
 # Project page
 
 ## Student
-Op de projectpagina kan je de opgave, de deadline en een lijst van je indieningen zien. Je kan op een indiening 
+Op de projectpagina kan je de opgave, de deadline en een lijst van je indieningen zien. Ook is de status zichtbaar, die meegeeft of de indiening voor de minimumtesten geslaagd is. Als men op een specifieke indiening klikt, komt men terecht op de [submission pagina](https://github.com/SELab-2/UGent-4/wiki/Website-documentatie#submissionpage) van de aangeklikte indiening.
 
 <img src="https://github.com/mathis2003/sel_wiki_resources/blob/main/project_page_1.png" width="800">
 
-Onderaan de pagina is er een knop om nieuwe indieningen te maken.
+Onderaan de pagina zijn er een knoppen om een nieuwe indiening te maken. Door op de 'upload' knop te drukken, zal er een bestandskiezer openen, waarin je het bestand dat je wenst in te dienen moet selecteren. Door nadien de 'Bevestig upload' knop te gebruiken, zal de indiening uitgevoerd worden. 
 
 <img src="https://github.com/mathis2003/sel_wiki_resources/blob/main/project_page_2.png" width="800">
 
-Je kan ook op de id van de indieningen klikken om de details ervan te zien.
-
-<img src="https://github.com/mathis2003/sel_wiki_resources/blob/main/submission_page.png" width="800">
 
 ## Lesgever
 
@@ -55,3 +52,6 @@ Bovendien kan een lesgever ook nog de opdracht aanpassen met een beschrijving, r
 
 <img src="https://github.com/mathis2003/sel_wiki_resources/blob/main/assignment_edit_page.png" width="800">
 
+# Submission page
+
+<img src="https://github.com/mathis2003/sel_wiki_resources/blob/main/submission_page.png" width="800">
