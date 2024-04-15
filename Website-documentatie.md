@@ -29,6 +29,7 @@ De lesgever krijgt dezelfde pagina, maar met controle over de inhoud ervan. Zo b
 Door rechtsonder op de plus-knop te duwen kan de lesgever ook nieuwe opdrachten aanmaken.
 
 <img src="https://github.com/sPAICEcake/sel_wiki_resources/blob/main/addChangeAssingment.png" width="800">
+<img src="https://github.com/sPAICEcake/sel_wiki_resources/blob/main/addChangeAssingment.png" width="800">
 
 # Project page
 
