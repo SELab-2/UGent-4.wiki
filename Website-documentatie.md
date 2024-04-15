@@ -4,7 +4,7 @@ Je zal eerst een inlogscherm krijgen. Als je op "inloggen" klikt dan zal je ofwe
 <img src="https://github.com/mathis2003/sel_wiki_resources/blob/main/inlog_pagina.png" width="800">
 
 # Homepage
-Op deze pagina kan je je vakken zien, en erop doorklikken om naar hun respectievelijke pagina's te gaan. Er staat in de kaart van een vak ook een handig klein overzichtje van je laatste indieningen. Bovenaan staat er ook nog een knop die je oude vakken kan tonen. Aan de rechterkant, kan men een kleine kalender terugvinden, waarop de data van de deadlines van alle project staan aangeduid. Het is mogelijk om hier terug naar te navigeren vanuit eender welke pagina, door op het logo van 'Ghent University' te klikken.
+Op deze pagina kan je je vakken zien, en erop doorklikken om naar hun respectievelijke pagina's te gaan. Er staat in de kaart van een vak ook een handig klein overzichtje van je laatste indieningen. Bovenaan staat er ook nog een knop die je oude vakken kan tonen. Aan de rechterkant, kan men een kleine kalender terugvinden, waarop de data van de deadlines van alle projecten staan aangeduid. Het is mogelijk om hier terug naar te navigeren vanuit eender welke pagina, door op het logo van 'Ghent University' (linksboven) te klikken.
 
 <img src="https://github.com/mathis2003/sel_wiki_resources/blob/main/home_pagina.png" width="800">
 
@@ -33,7 +33,7 @@ Door rechtsonder op de plus-knop te duwen kan de lesgever ook nieuwe opdrachten 
 # Project page
 
 ## Student
-Op de projectpagina kan je de opgave, de deadline en een lijst van je indieningen zien. Ook is de status zichtbaar, die meegeeft of de indiening voor de minimumtesten geslaagd is. Als men op een specifieke indiening klikt, komt men terecht op de [submission pagina](https://github.com/SELab-2/UGent-4/wiki/Website-documentatie#submission-page) van de aangeklikte indiening.
+Op de projectpagina kan je de opgave, de deadline en een lijst van je indieningen zien. Ook is de status zichtbaar, die meegeeft of de indiening voor de minimumtesten geslaagd is. Als men op een specifieke indiening klikt, komt men terecht op de [submission pagina](https://github.com/SELab-2/UGent-4/wiki/Website-documentatie#submission-page) van de geselecteerde indiening.
 
 <img src="https://github.com/mathis2003/sel_wiki_resources/blob/main/project_page_1.png" width="800">
 
@@ -53,14 +53,13 @@ Bovendien kan een lesgever ook nog de opdracht aanpassen met een beschrijving, r
 <img src="https://github.com/mathis2003/sel_wiki_resources/blob/main/assignment_edit_page.png" width="800">
 
 # Submission page
-
+Deze pagina ziet er hetzelfde uit, voor zowel student als lesgever. Op de deze pagina kan je de details van de opdracht raadplegen, maar ook de ingediende bestanden downloaden en kijken of de indiening geslaagd is voor de minimumvereisten.
 <img src="https://github.com/mathis2003/sel_wiki_resources/blob/main/submission_page.png" width="800">
 
 # Group page
 
-## Student
-
 ## Lesgever
+Deze pagina is enkel zichtbaar voor de lesgever, en laat deze toe om groepen voor opdrachten te beheren.
 
 # Scores page
 
