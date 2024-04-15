@@ -4,7 +4,7 @@ Je zal eerst een inlogscherm krijgen. Als je op "inloggen" klikt dan zal je ofwe
 <img src="https://github.com/mathis2003/sel_wiki_resources/blob/main/inlog_pagina.png" width="800">
 
 # Homepage
-Op deze pagina kan je je vakken zien, en erop doorklikken om naar hun respectievelijke pagina's te gaan. Er staat in de kaart van een vak ook een handig klein overzichtje van je laatste indieningen. Bovenaan staat er ook nog een knop die je oude vakken kan tonen.
+Op deze pagina kan je je vakken zien, en erop doorklikken om naar hun respectievelijke pagina's te gaan. Er staat in de kaart van een vak ook een handig klein overzichtje van je laatste indieningen. Bovenaan staat er ook nog een knop die je oude vakken kan tonen. Aan de rechterkant, kan men een kleine kalender terugvinden, waarop de data van de deadlines van alle project staan aangeduid. Het is mogelijk om hier terug naar te navigeren vanuit eender welke pagina, door op het logo van 'Ghent University' te klikken.
 
 <img src="https://github.com/mathis2003/sel_wiki_resources/blob/main/home_pagina.png" width="800">
 
@@ -55,3 +55,13 @@ Bovendien kan een lesgever ook nog de opdracht aanpassen met een beschrijving, r
 # Submission page
 
 <img src="https://github.com/mathis2003/sel_wiki_resources/blob/main/submission_page.png" width="800">
+
+# Group page
+
+## Student
+
+## Lesgever
+
+# Scores page
+
+## Lesgever
