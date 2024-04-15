@@ -16,7 +16,7 @@ Als je op het icoontje van je profiel klikt, kan je de taal instellen of uitlogg
 
 ## Student
 
-Op de vak pagina staat een kort overzicht van de projecten met wat metadata. Als je op een rij uit de lijst klikt wordt je doorverwezen naar de [project pagina]().
+Op de vak pagina staat een kort overzicht van de projecten met wat metadata. Als je op een rij uit de lijst klikt wordt je doorverwezen naar de [project pagina](https://github.com/SELab-2/UGent-4/wiki/Website-documentatie#project-page).
 
 <img src="https://github.com/mathis2003/sel_wiki_resources/blob/main/vak_pagina.png" width="800">
 
@@ -33,7 +33,7 @@ Door rechtsonder op de plus-knop te duwen kan de lesgever ook nieuwe opdrachten 
 # Project page
 
 ## Student
-Op de projectpagina kan je de opgave, de deadline en een lijst van je indieningen zien. Ook is de status zichtbaar, die meegeeft of de indiening voor de minimumtesten geslaagd is. Als men op een specifieke indiening klikt, komt men terecht op de [submission pagina](https://github.com/SELab-2/UGent-4/wiki/Website-documentatie#submissionpage) van de aangeklikte indiening.
+Op de projectpagina kan je de opgave, de deadline en een lijst van je indieningen zien. Ook is de status zichtbaar, die meegeeft of de indiening voor de minimumtesten geslaagd is. Als men op een specifieke indiening klikt, komt men terecht op de [submission pagina](https://github.com/SELab-2/UGent-4/wiki/Website-documentatie#submission-page) van de aangeklikte indiening.
 
 <img src="https://github.com/mathis2003/sel_wiki_resources/blob/main/project_page_1.png" width="800">
 
