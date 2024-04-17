@@ -41,6 +41,9 @@ Welkom bij de UGent-4 wiki!
 Ga naar de UGent-4/frontend/frontend folder. Run het commando: ```npm run dev```. Normaal kan je nu naar de url `http://localhost:5173/` surfen in je browser en de frontend zien. Als je een wit scherm ziet dan kan je proberen om de frontend te stoppen, `npm audit fix` te runnen in dezelfde folder, en de frontend opnieuw te runnen.
 
 
+### Linting:
+`npm run lint` in de ***frontend/frontend*** directory.
+
 ### Testen:
 
 - WIP
@@ -74,7 +77,5 @@ Je kan dan surfen naar http://127.0.0.1:8000/ om de api te zien.
 Je checkt zowel de linting als de tests.
 
 ### Linting:
-
-#### Frontend: `npm run lint` in de ***frontend/frontend*** directory.
-#### Backend:  `flake8 .` in de ***api*** directory.
+`flake8 .` in de ***api*** directory.
 
