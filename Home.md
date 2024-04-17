@@ -76,5 +76,5 @@ Je checkt zowel de linting als de tests.
 ### Linting:
 
 #### Frontend: `npm run lint` in de ***frontend/frontend*** directory.
-### Backend:  `flake8 .` in de ***api*** directory.
+#### Backend:  `flake8 .` in de ***api*** directory.
 
