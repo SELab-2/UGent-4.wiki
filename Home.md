@@ -42,9 +42,10 @@ Ga naar de UGent-4/frontend/frontend folder. Run het commando: ```npm run dev```
 
 
 ### Linting:
+in de ***frontend/frontend*** directory.
 ```sh
-npm run lint` in de
-``` ***frontend/frontend*** directory.
+npm run lint
+``` 
 
 ### Testen:
 
@@ -79,5 +80,8 @@ Je kan dan surfen naar http://127.0.0.1:8000/ om de api te zien.
 Je checkt zowel de linting als de tests.
 
 ### Linting:
-`flake8 .` in de ***api*** directory.
+in de ***api*** directory.
+```sh
+flake8 .
+``` 
 
