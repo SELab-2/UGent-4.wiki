@@ -42,7 +42,9 @@ Ga naar de UGent-4/frontend/frontend folder. Run het commando: ```npm run dev```
 
 
 ### Linting:
-`npm run lint` in de ***frontend/frontend*** directory.
+```sh
+npm run lint` in de
+``` ***frontend/frontend*** directory.
 
 ### Testen:
 
