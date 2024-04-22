@@ -198,6 +198,9 @@
 ### 3. api/indieningen/\<int:id\>/indiening_bestanden/
    - **GET**: Download alle indiening_bestanden in een zip file van de indiening met gegeven `indiening_id`.
 
+### 4. api/indieningen/\<int:id\>/artefacten/
+   - **GET**: Download de gegenereerde artefacten van de docker environment in een zipfile `artefacten.zip`.
+
 ## JSON-voorstelling:
 ```py
 {
