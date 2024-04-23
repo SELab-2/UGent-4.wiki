@@ -54,6 +54,9 @@
    - **PUT**, **PATCH**: Pas het vak met gegeven `vak_id` aan. Zie `JSON-voorstelling` voor `body` vereisten.
    - **DELETE**: Verwijder het vak met gegeven `vak_id`
 
+### 3. api/vakken/\<int:id\>/accept_invite/
+   - **GET**: Accepteer de invite van een gegeven vak met `vak_id`
+
 ## JSON-voorstelling:
 ```py
 {
@@ -62,7 +65,8 @@
     "jaar": <int> (VB: voor 2024-2025 zou 2025 worden opgeslaan),
     ["gearchiveerd": <bool>, default=false],
     "studenten": <list[int]>,
-    "lesgevers": <list[int]>
+    "lesgevers": <list[int]>,
+    "invited": <list[int]>
 }
 ```
 
