@@ -44,6 +44,9 @@
 
 ### 1. /api/vakken/
    - **GET**: Krijg een lijst van alle vakken in JSON-formaat.
+      - Parameters:
+         - `in=<bool>`: Filtert op vakken waarvan de gebruiker deel uitmaakt.
+         - `gearchiveerd=<bool>`: Filtert op gearchiveerde vakken.
    - **POST**: Maak een nieuw vak aan. Zie `JSON-voorstelling` voor `body` vereisten.
 
 ### 2. api/vakken/\<int:id\>/
@@ -56,6 +59,8 @@
 {
     ("vak_id": <int>),
     "naam": <string>,
+    "jaar": <int>, (VB: voor 2024-2025 zou 2025 worden opgeslaan)
+    "gearchiveerd": <bool>,
     "studenten": <list[int]>,
     "lesgevers": <list[int]>
 }
