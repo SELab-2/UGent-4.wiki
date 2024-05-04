@@ -54,9 +54,38 @@ Bovendien kan een lesgever ook nog de opdracht aanpassen door op het potlood-ico
 
 <img src="https://github.com/sPAICEcake/sel_wiki_resources/blob/43c1424dc9dc724c033cd0f8f7175bb38d86e653/addChangeAssignment.png" width="800">
 
+## Test scripts
+Voor de test scripts heb je 3 mogelijkheden:
+1. Een test script uploaden.
+2. Zelf een test script "from scratch" schrijven
+3. Starten vanaf een template test script.
+
+Vooral dat laatste puntje verdient nog wat meer uitleg. Een template kan je openen in ofwel de ingebouwde text editor van de webapp. Ofwel kan je kiezen om een Grafische interface te openen met speciale UI elementen om de parameters aan te passen. Als er bijvoorbeeld een parameter is dat een string is, dan krijg je een text field. Voor een boolean een toggle (of checkbox). Voor een lijst een dropdown, enz...
+
+Als je zelf een template script wilt schrijven, dan kan dat ook.
+Je begint gewoon met een leeg (of bestaand) start script te openen in een text editor. Dit kan de text editor van de webapp zijn of een op je eigen machine. Daarna schrijf je gewoon de code zoals gebruikelijk, maar de parameters die je wilt tonen in de grafische interface, die moet je best bovenaan als variable assignment schrijven. Daar stopt het niet, op dit moment zal de grafische interface nog geen enkele parameter tonen. Boven de declaratie van je parameter in je code, kan je eventueel nog een beschrijvende comment plaatsen. Als je dit doet, dan zal de interface deze beschrijving bij het UI element van de parameter zetten. Daarboven plaats je een line comment die start met "@param". Pas als je dit doet zal de grafische interface de variabele als een parameter zien die getoond moet worden aan de eindgebruiker.
+
+Een voorbeeld van zo een code in bash is dan bijvoorbeeld:
+```bash
+
+
+#@param
+# Schrijf in dit veld je voornaam.
+naam=""
+
+# de constante pi, nodig voor wanneer we de omtrek berekenen van het object dat de student indient.
+pi=3.14159
+
+#code...
+```
+
+Wanneer iemand dit testscript dan opent in de grafische interface, zal die persoon een veldje invullen dat "naam" noemt. Naast Dat veldje zal de tekst "Schrijf in dit veld je voornaam." staan. De parameter pi wordt **niet** getoond in de interface. Want hierbij stond geen #@param comment. Dit is handig voor degene die de test schrijft. Want voor de boekhouding van je code wil je soms variabelen schrijven in de plaats van magic numbers. Maar die variabelen zijn moeten soms niet getoond worden aan de eindgebruiker.
+
+
 # Submission page
 Deze pagina ziet er hetzelfde uit, voor zowel student als lesgever. Op de deze pagina kan je de details van de opdracht raadplegen, maar ook de ingediende bestanden downloaden en kijken of de indiening geslaagd is voor de minimumvereisten.
 <img src="https://github.com/mathis2003/sel_wiki_resources/blob/main/submission_page.png" width="800">
+
 
 # Group page
 
