@@ -100,7 +100,7 @@
     ("project_id": <int>),
     "titel": <string>,
     "beschrijving": <string>,
-    "opgave_bestand": <file>,
+    ["opgave_bestand": <file>],
     "vak": <int>,
     ["max_score": <int>, default=20],
     ["max_groep_grootte": <int>, default=1],
