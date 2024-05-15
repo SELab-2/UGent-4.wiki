@@ -261,3 +261,28 @@
    - Elke indiening kan maximum één score krijgen.
    - `indiening` mag niet aangepast worden bij een PUT request.
 
+
+# Templates
+
+## HTTP Requests
+
+### 1. /api/templates/
+   - **GET**: Krijg een lijst van alle templates in JSON-formaat.
+      - Parameters:
+         - `lesgever_id=<int>`: Filtert templates op hun corresponderende lesgever.
+   - **POST**: Maak een nieuwe template aan. Zie `JSON-voorstelling` voor `body` vereisten.
+
+### 2. api/templates/\<int:id\>/
+   - **GET**: Krijg de template met gegeven `template_id` in JSON-formaat.
+   - **PUT**, **PATCH**: Pas de template met gegeven `template_id` aan. Zie `JSON-voorstelling` voor `body` vereisten.
+   - **DELETE**: Verwijder de template met gegeven `template_id`
+
+## JSON-voorstelling:
+```py
+{
+    ("template_id": <int>),
+    "user": <int>,
+    "bestand": <int>
+}
+```
+
