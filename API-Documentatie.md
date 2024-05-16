@@ -204,8 +204,8 @@
    - **GET**: Krijg de indiening met gegeven `indiening_id` in JSON-formaat.
    - **DELETE**: Verwijder de indiening met gegeven `indiening_id`
 
-### 3. api/indieningen/\<int:id\>/indiening_bestanden/
-   - **GET**: Download alle indiening_bestanden in een zip file van de indiening met gegeven `indiening_id`.
+### 3. api/indieningen/\<int:id\>/indiening_bestand/
+   - **GET**: Download het indiening_bestand van de indiening met gegeven `indiening_id`.
 
 ### 4. api/indieningen/\<int:id\>/artefacten/
    - **GET**: Download de gegenereerde artefacten van de docker environment in een zipfile `artefacten.zip`.
@@ -215,6 +215,7 @@
 {
    ("indiening_id": <int>),
    "groep": <int>,
+   "bestand": <file>,
    ("tijdstip": <YYYY-MM-DDTHH:MM>),
    ("status": <int>, choices=[-1 (=FAIL), 0 (=PENDING), 1 (=PASSED)]),
    ("result": <string>),
