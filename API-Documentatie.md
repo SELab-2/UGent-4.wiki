@@ -103,6 +103,7 @@
     ["opgave_bestand": <file>],
     "vak": <int>,
     ["max_score": <int>, default=20],
+    ["aantal_groepen": <int>, default=10],
     ["max_groep_grootte": <int>, default=1],
     ["student_groep": <bool>, default=false],
     ["deadline": <YYYY-MM-DDTHH:MM>, default=null],
