@@ -284,7 +284,7 @@
 {
     ("template_id": <int>),
     "user": <int>,
-    "bestand": <int>
+    "bestand": <file>
 }
 ```
 
