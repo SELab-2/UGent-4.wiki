@@ -279,6 +279,11 @@
    - **PUT**, **PATCH**: Pas de template met gegeven `template_id` aan. Zie `JSON-voorstelling` voor `body` vereisten.
    - **DELETE**: Verwijder de template met gegeven `template_id`
 
+### 3. api/templates/\<int:id\>/template/
+   - **GET**: Krijg het template bestand terug
+      - Parameters:
+         - `content=<bool>`: Als deze parameter op `true` staat, zal alleen de inhoud van het bestand teruggegeven worden in JSON-formaat: `{"content": <bestand_inhoud>}`
+
 ## JSON-voorstelling:
 ```py
 {
