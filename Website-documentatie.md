@@ -135,7 +135,7 @@ Deze pagina is enkel zichtbaar voor de lesgever, en laat deze toe om groepen voo
 De leerkracht kan snel studenten opzoeken met in de zoekbalk
 
 
-<img src="https://github.com/friedrecursion/selab2_wiki/blob/main/images/group_page_search_bar.png" width="800">
+<img src="https://github.com/friedrecursion/selab2_wiki/blob/main/images/group_page_search_bar.png" width="300">
 
 
 # Scores page
