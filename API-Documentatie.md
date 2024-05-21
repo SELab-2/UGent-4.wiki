@@ -62,7 +62,7 @@
 {
     ("vak_id": <int>),
     "naam": <string>,
-    "jaar": <int> (VB: voor 2024-2025 zou 2025 worden opgeslaan),
+    "jaartal": <int> (VB: voor 2024-2025 zou 2025 worden opgeslaan),
     ["gearchiveerd": <bool>, default=false],
     "studenten": <list[int]>,
     "lesgevers": <list[int]>,
