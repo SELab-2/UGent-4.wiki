@@ -53,7 +53,7 @@ Hiervoor dient men een naam, een deadline, een eventuele extra deadline (BST) en
 
 ## Student
 Op de projectpagina kan je de opgave, de deadline en een lijst van je indieningen zien. Ook is de status zichtbaar, die meegeeft of de indiening voor de minimumtesten geslaagd is. 
-Onderaan de pagina zijn er een knoppen om een nieuwe indiening te maken. Door op de 'upload' knop te drukken, zal er een bestandskiezer openen, waarin je het bestand dat je wenst in te dienen moet selecteren. Door nadien de 'Bevestig upload' knop te gebruiken, zal de indiening uitgevoerd worden.
+Onderaan de pagina zijn er een knoppen om een nieuwe indiening te maken. Door op de 'upload' knop te drukken, zal er een bestandskiezer openen, waarin je het bestand dat je wenst in te dienen moet selecteren. Door nadien de 'Bevestig' knop te gebruiken, zal de indiening uitgevoerd worden.
 
 
 <img src="https://github.com/friedrecursion/selab2_wiki/blob/main/images/assignment.png" width="800">
@@ -119,7 +119,7 @@ Deze pagina ziet er hetzelfde uit, voor zowel student als lesgever. Op de deze p
 
 # Group page
 ## Student
-Deze pagina is enkel zichtbaar voor de student, als de leerkracht het heeft toegelaten voor studenten om een groep te kiezen. Op deze pagina kan een student groepjes verlaten en lid worden van nieuwe groep indien er nog plaats is.
+Deze pagina is enkel zichtbaar voor de student, indien de leerkracht het toelaat dat studenten zelf een groep mogen kiezen. Op deze pagina kan een student een groep verlaten en/of lid worden van nieuwe groep indien er nog plaats is.
 
 
 <img src="https://github.com/friedrecursion/selab2_wiki/blob/main/images/group_choose_page.png" width="800">
@@ -127,12 +127,12 @@ Deze pagina is enkel zichtbaar voor de student, als de leerkracht het heeft toeg
 
 
 ## Lesgever
-Deze pagina is enkel zichtbaar voor de lesgever, en laat deze toe om groepen voor opdrachten te beheren. Zo kan ervoor gekozen worden om willekeurige groepen te maken, of om studenten te laten kiezen. Het aantal studenten per groep kan aangepast worden en aan student kan handmatig in een groep gestoken worden of uit een groep verwijderd worden.
+Deze pagina is enkel zichtbaar voor de lesgever, en laat deze toe om groepen voor opdrachten te beheren. Zo kan ervoor gekozen worden om willekeurige groepen te vormen, of om studenten toe te laten zelf te kiezen. Bovendien is het ook mogelijk om handmatig groepen samen te stellen.
 
 <img src="https://github.com/friedrecursion/selab2_wiki/blob/main/images/group_page.png" width="800">
 
 
-De leerkracht kan snel studenten opzoeken met in de zoekbalk
+De leerkracht kan snel studenten opzoeken dankzij de zoekbalk:
 
 
 <img src="https://github.com/friedrecursion/selab2_wiki/blob/main/images/group_page_search_bar.png" width="300">
