@@ -43,6 +43,15 @@ De lesgever krijgt dezelfde pagina, maar met controle over de inhoud ervan. Zo b
 <img src="https://github.com/friedrecursion/selab2_wiki/blob/main/images/subject_page_teacher.png" width="800">
 
 
+\
+Door op het potloodje te drukken kan de lesgever een vak aanpassen, dan komt hij/zij op deze pagina terecht.
+De lesgever kan er studenten en lesgevers toevoegen en de naam van het vak aanpassen.
+De lesgever heeft ook een plus knop op de home pagina om een volledig nieuw vak aan te maken. Dan krijgt de lesgever dezelfde pagina te zien, enkel waar nog geen gegevens zijn ingevuld.
+
+<img src="https://github.com/friedrecursion/selab2_wiki/blob/main/images/add_subject.png" width="800">
+
+
+
 Door rechtsonder op de plus-knop te duwen kan de lesgever ook nieuwe opdrachten aanmaken.
 
 <img src="https://github.com/friedrecursion/selab2_wiki/blob/main/images/add_assignment.png" width="800">
