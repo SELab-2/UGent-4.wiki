@@ -1,34 +1,38 @@
 # Ugent-4
 Welkom bij de UGent-4 wiki!
 
-## Team:
+# Team:
 
-### Groeps Leider
+## Groeps Leider
 - Alexandre Paice
 
-### Server Admin
+## Server Admin
 - Mathis De Witte
 
-### Technical Lead
+## Technical Lead
 - Timon Coucke
 
-### Klant Communicatie
+## Klant Communicatie
 - Elias Meynckens
 
-### Testing
+## Testing
 - Arnout Allaert
 
-### Backend
+## Backend
 - Alexandre Paice
 - Mathis De Witte
 - Timon Coucke
 
-### Frontend
+## Frontend
 - Ben De Meurichy
 - Elias Meynckens
 - Gus Vanpoucke
 - Alexandre Paice
 - Robbe Schildermans
+
+# Deployment diagram
+![image](https://github.com/SELab-2/UGent-4/assets/49711425/805e37c4-fd67-4e68-8b8a-1310efce7864)
+
 
 # Frontend
 
@@ -40,19 +44,19 @@ Welkom bij de UGent-4 wiki!
 ### De frontend lokaal runnen:
 Ga naar de UGent-4/frontend/frontend folder. Run het commando: ```npm run dev```. Normaal kan je nu naar de url `http://localhost:5173/` surfen in je browser en de frontend zien. Als je een wit scherm ziet dan kan je proberen om de frontend te stoppen, `npm audit fix` te runnen in dezelfde folder, en de frontend opnieuw te runnen.
 
-
 ### Linting:
-in de ***frontend/frontend*** directory.
-```sh
-npm run lint
-``` 
+De volgende commando's run je van de ***frontend/frontend*** directory:
+`npm run lint`: geeft een lijst van alle linting errors weer.
+`npm run lint -- --fix`: fixt een aantal linting errors automatisch indien mogelijk.
+`npm run format`: format alle files in het project volgens de instellingen in ***.prettierrc***.
+
+Er kan niet gepushed worden als er nog linting errors aanwezig zijn.
 
 ### Testen:
 
-Je kan visueel in de browser de testen volgen door het commando `npm run cypress-open` te runnen. Je zal dan ook de keuze krijgen om te kiezen tussen E2E testen of component testen te volgen.
+Je kan visueel in de browser de testen volgen door het commando `npm run cypress-open` te runnen. Je zal dan ook de keuze krijgen om te kiezen tussen E2E testen of om component testen te volgen.
 
 `npm run cypress-e2e` en `cypress-component` zullen de e2e testen en de component testen runnen en in de terminal tonen of ze slagen.
-
 
 # Backend
 
@@ -83,8 +87,11 @@ Je kan dan surfen naar http://127.0.0.1:8000/ om de api te zien.
 Je checkt zowel de linting als de tests.
 
 ### Linting:
-in de ***api*** directory.
-```sh
-flake8 .
-``` 
+De volgende commando's run je van de ***api*** directory:
+Run het commando `flake8 .`. De output vertelt je waar de codestijl fout is. Om snel deze stijlfouten op te lossen kan je `black .`runnen.
+
+
+### Testing:
+Run het commando `./manage.py test` in de ***UGENT-4*** directory.
+
 
